@@ -3,8 +3,8 @@
     "43949": {
       "entry_id": 43949,
       "gw": 13,
-      "points": 1,
-      "net_points": 1,
+      "points": 22,
+      "net_points": 22,
       "transfer_cost": 0,
       "bank": 49,
       "value": 1015,
@@ -19,7 +19,7 @@
           "first_name": "David",
           "second_name": "Raya Martín",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 112,
@@ -43,7 +43,7 @@
           "first_name": "Gabriel",
           "second_name": "dos Santos Magalhães",
           "element_type": 2,
-          "points": 0
+          "points": 2
         },
         {
           "element": 305,
@@ -67,7 +67,7 @@
           "first_name": "Noah",
           "second_name": "Okafor",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -79,7 +79,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 40,
@@ -91,7 +91,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 427,
@@ -103,7 +103,7 @@
           "first_name": "Bryan",
           "second_name": "Mbeumo",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 79,
@@ -115,7 +115,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 379,
@@ -127,7 +127,7 @@
           "first_name": "Alexander",
           "second_name": "Isak",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 166,
@@ -139,7 +139,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 497,
@@ -163,7 +163,7 @@
           "first_name": "Pascal",
           "second_name": "Groß",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 566,
@@ -175,7 +175,7 @@
           "first_name": "António João",
           "second_name": "Pereira de Albuquerque Tavares da Silva",
           "element_type": 2,
-          "points": 0
+          "points": 9
         },
         {
           "element": 391,
@@ -187,7 +187,7 @@
           "first_name": "Joško",
           "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 0
+          "points": 8
         }
       ],
       "manager": "Elfiky"
@@ -195,8 +195,8 @@
     "3492393": {
       "entry_id": 3492393,
       "gw": 13,
-      "points": 0,
-      "net_points": 0,
+      "points": 32,
+      "net_points": 32,
       "transfer_cost": 0,
       "bank": 28,
       "value": 1027,
@@ -211,7 +211,7 @@
           "first_name": "David",
           "second_name": "Raya Martín",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 502,
@@ -235,7 +235,7 @@
           "first_name": "Lewis",
           "second_name": "Hall",
           "element_type": 2,
-          "points": 0
+          "points": 3
         },
         {
           "element": 31,
@@ -259,7 +259,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -271,7 +271,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 53,
@@ -283,7 +283,7 @@
           "first_name": "Johan",
           "second_name": "Manzambi",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 286,
@@ -295,7 +295,7 @@
           "first_name": "Mohamed",
           "second_name": "Belloumi",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -307,7 +307,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 379,
@@ -319,7 +319,7 @@
           "first_name": "Alexander",
           "second_name": "Isak",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 79,
@@ -331,7 +331,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 572,
@@ -343,7 +343,7 @@
           "first_name": "Konstantinos",
           "second_name": "Tzolakis",
           "element_type": 1,
-          "points": 0
+          "points": 3
         },
         {
           "element": 115,
@@ -355,7 +355,7 @@
           "first_name": "Maxim",
           "second_name": "De Cuyper",
           "element_type": 2,
-          "points": 0
+          "points": 5
         },
         {
           "element": 124,
@@ -367,7 +367,7 @@
           "first_name": "Pascal",
           "second_name": "Groß",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 32,
@@ -379,7 +379,7 @@
           "first_name": "Matty",
           "second_name": "Cash",
           "element_type": 2,
-          "points": 0
+          "points": 5
         }
       ],
       "manager": "Saady"
@@ -389,8 +389,8 @@
     "1102089": {
       "entry_id": 1102089,
       "gw": 13,
-      "points": 0,
-      "net_points": 0,
+      "points": 53,
+      "net_points": 53,
       "transfer_cost": 0,
       "bank": 20,
       "value": 1015,
@@ -405,7 +405,7 @@
           "first_name": "Bart",
           "second_name": "Verbruggen",
           "element_type": 1,
-          "points": 0
+          "points": 10
         },
         {
           "element": 31,
@@ -453,7 +453,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 480,
@@ -465,7 +465,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 0
+          "points": 7
         },
         {
           "element": 154,
@@ -477,7 +477,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 453,
@@ -489,7 +489,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         },
         {
           "element": 249,
@@ -501,7 +501,7 @@
           "first_name": "Thierno",
           "second_name": "Barry",
           "element_type": 4,
-          "points": 0
+          "points": 5
         },
         {
           "element": 379,
@@ -513,7 +513,7 @@
           "first_name": "Alexander",
           "second_name": "Isak",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -525,7 +525,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 497,
@@ -549,7 +549,7 @@
           "first_name": "Yasin",
           "second_name": "Ayari",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 305,
@@ -581,8 +581,8 @@
     "4696525": {
       "entry_id": 4696525,
       "gw": 13,
-      "points": 1,
-      "net_points": 1,
+      "points": 52,
+      "net_points": 52,
       "transfer_cost": 0,
       "bank": 32,
       "value": 1015,
@@ -597,7 +597,7 @@
           "first_name": "Bart",
           "second_name": "Verbruggen",
           "element_type": 1,
-          "points": 0
+          "points": 10
         },
         {
           "element": 8,
@@ -645,7 +645,7 @@
           "first_name": "Pascal",
           "second_name": "Groß",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 40,
@@ -657,7 +657,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 480,
@@ -669,7 +669,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 0
+          "points": 7
         },
         {
           "element": 68,
@@ -681,7 +681,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 366,
@@ -693,7 +693,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 0
+          "points": 10
         },
         {
           "element": 411,
@@ -705,7 +705,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 166,
@@ -717,7 +717,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 572,
@@ -729,7 +729,7 @@
           "first_name": "Konstantinos",
           "second_name": "Tzolakis",
           "element_type": 1,
-          "points": 0
+          "points": 3
         },
         {
           "element": 346,
@@ -741,7 +741,7 @@
           "first_name": "Dominic",
           "second_name": "Calvert-Lewin",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 282,
@@ -753,7 +753,7 @@
           "first_name": "Ryan",
           "second_name": "Giles",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 176,
@@ -775,8 +775,8 @@
     "1338459": {
       "entry_id": 1338459,
       "gw": 13,
-      "points": 0,
-      "net_points": 0,
+      "points": 34,
+      "net_points": 34,
       "transfer_cost": 0,
       "bank": 28,
       "value": 1030,
@@ -791,7 +791,7 @@
           "first_name": "Bart",
           "second_name": "Verbruggen",
           "element_type": 1,
-          "points": 0
+          "points": 10
         },
         {
           "element": 112,
@@ -839,7 +839,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 40,
@@ -851,7 +851,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -863,7 +863,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 124,
@@ -875,7 +875,7 @@
           "first_name": "Pascal",
           "second_name": "Groß",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 15,
@@ -887,7 +887,7 @@
           "first_name": "Martin",
           "second_name": "Ødegaard",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 166,
@@ -899,7 +899,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -911,7 +911,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 497,
@@ -935,7 +935,7 @@
           "first_name": "Dominic",
           "second_name": "Calvert-Lewin",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 175,
@@ -967,8 +967,8 @@
     "3915093": {
       "entry_id": 3915093,
       "gw": 13,
-      "points": 0,
-      "net_points": 0,
+      "points": 39,
+      "net_points": 39,
       "transfer_cost": 0,
       "bank": 4,
       "value": 1011,
@@ -983,7 +983,7 @@
           "first_name": "Bart",
           "second_name": "Verbruggen",
           "element_type": 1,
-          "points": 0
+          "points": 10
         },
         {
           "element": 112,
@@ -1019,7 +1019,7 @@
           "first_name": "Maxim",
           "second_name": "De Cuyper",
           "element_type": 2,
-          "points": 0
+          "points": 5
         },
         {
           "element": 40,
@@ -1031,7 +1031,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 426,
@@ -1043,7 +1043,7 @@
           "first_name": "Bruno",
           "second_name": "Borges Fernandes",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 366,
@@ -1055,7 +1055,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 0
+          "points": 10
         },
         {
           "element": 124,
@@ -1067,7 +1067,7 @@
           "first_name": "Pascal",
           "second_name": "Groß",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 166,
@@ -1079,7 +1079,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 79,
@@ -1091,7 +1091,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 379,
@@ -1103,7 +1103,7 @@
           "first_name": "Alexander",
           "second_name": "Isak",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 385,
@@ -1115,7 +1115,7 @@
           "first_name": "James",
           "second_name": "Trafford",
           "element_type": 1,
-          "points": 0
+          "points": 1
         },
         {
           "element": 336,
@@ -1127,7 +1127,7 @@
           "first_name": "Noah",
           "second_name": "Okafor",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 60,
@@ -1139,7 +1139,7 @@
           "first_name": "James",
           "second_name": "Hill",
           "element_type": 2,
-          "points": 0
+          "points": 8
         },
         {
           "element": 334,
@@ -1151,7 +1151,7 @@
           "first_name": "Tarik",
           "second_name": "Muharemović",
           "element_type": 2,
-          "points": 0
+          "points": 1
         }
       ],
       "manager": "Ahmed Nour"
@@ -1161,8 +1161,8 @@
     "4638841": {
       "entry_id": 4638841,
       "gw": 13,
-      "points": 9,
-      "net_points": 9,
+      "points": 46,
+      "net_points": 46,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1016,
@@ -1177,7 +1177,7 @@
           "first_name": "Emiliano",
           "second_name": "Martínez Romero",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 115,
@@ -1189,7 +1189,7 @@
           "first_name": "Maxim",
           "second_name": "De Cuyper",
           "element_type": 2,
-          "points": 0
+          "points": 5
         },
         {
           "element": 499,
@@ -1225,7 +1225,7 @@
           "first_name": "Noni",
           "second_name": "Madueke",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 512,
@@ -1249,7 +1249,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 68,
@@ -1261,7 +1261,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 166,
@@ -1273,7 +1273,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -1285,7 +1285,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 379,
@@ -1297,7 +1297,7 @@
           "first_name": "Alexander",
           "second_name": "Isak",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 496,
@@ -1321,7 +1321,7 @@
           "first_name": "Pedro",
           "second_name": "Lomba Neto",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 305,
@@ -1353,8 +1353,8 @@
     "4648250": {
       "entry_id": 4648250,
       "gw": 13,
-      "points": 9,
-      "net_points": 9,
+      "points": 63,
+      "net_points": 63,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1007,
@@ -1369,7 +1369,7 @@
           "first_name": "Bart",
           "second_name": "Verbruggen",
           "element_type": 1,
-          "points": 0
+          "points": 10
         },
         {
           "element": 391,
@@ -1381,7 +1381,7 @@
           "first_name": "Joško",
           "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 0
+          "points": 8
         },
         {
           "element": 8,
@@ -1417,7 +1417,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 40,
@@ -1429,7 +1429,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 15,
@@ -1441,7 +1441,7 @@
           "first_name": "Martin",
           "second_name": "Ødegaard",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 127,
@@ -1453,7 +1453,7 @@
           "first_name": "Diego",
           "second_name": "Gómez Amarilla",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 79,
@@ -1465,7 +1465,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -1477,7 +1477,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 166,
@@ -1489,7 +1489,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 496,
@@ -1513,7 +1513,7 @@
           "first_name": "Jérémy",
           "second_name": "Doku",
           "element_type": 3,
-          "points": 0
+          "points": 6
         },
         {
           "element": 175,
@@ -1547,8 +1547,8 @@
     "92255": {
       "entry_id": 92255,
       "gw": 13,
-      "points": 0,
-      "net_points": 0,
+      "points": 33,
+      "net_points": 33,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1036,
@@ -1587,7 +1587,7 @@
           "first_name": "Joško",
           "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 0
+          "points": 8
         },
         {
           "element": 115,
@@ -1599,7 +1599,7 @@
           "first_name": "Maxim",
           "second_name": "De Cuyper",
           "element_type": 2,
-          "points": 0
+          "points": 5
         },
         {
           "element": 68,
@@ -1611,7 +1611,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 426,
@@ -1623,7 +1623,7 @@
           "first_name": "Bruno",
           "second_name": "Borges Fernandes",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 40,
@@ -1635,7 +1635,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 124,
@@ -1647,7 +1647,7 @@
           "first_name": "Pascal",
           "second_name": "Groß",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 79,
@@ -1659,7 +1659,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 166,
@@ -1671,7 +1671,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -1683,7 +1683,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 109,
@@ -1695,7 +1695,7 @@
           "first_name": "Bart",
           "second_name": "Verbruggen",
           "element_type": 1,
-          "points": 0
+          "points": 10
         },
         {
           "element": 45,
@@ -1707,7 +1707,7 @@
           "first_name": "John",
           "second_name": "McGinn",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 175,
@@ -1739,8 +1739,8 @@
     "1421188": {
       "entry_id": 1421188,
       "gw": 13,
-      "points": 0,
-      "net_points": 0,
+      "points": 42,
+      "net_points": 42,
       "transfer_cost": 0,
       "bank": 5,
       "value": 1019,
@@ -1767,7 +1767,7 @@
           "first_name": "Maxim",
           "second_name": "De Cuyper",
           "element_type": 2,
-          "points": 0
+          "points": 5
         },
         {
           "element": 8,
@@ -1791,7 +1791,7 @@
           "first_name": "Tarik",
           "second_name": "Muharemović",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 453,
@@ -1803,7 +1803,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         },
         {
           "element": 427,
@@ -1815,7 +1815,7 @@
           "first_name": "Bryan",
           "second_name": "Mbeumo",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 40,
@@ -1827,7 +1827,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -1839,7 +1839,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 379,
@@ -1851,7 +1851,7 @@
           "first_name": "Alexander",
           "second_name": "Isak",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -1863,7 +1863,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 166,
@@ -1875,7 +1875,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 572,
@@ -1887,7 +1887,7 @@
           "first_name": "Konstantinos",
           "second_name": "Tzolakis",
           "element_type": 1,
-          "points": 0
+          "points": 3
         },
         {
           "element": 268,
@@ -1933,8 +1933,8 @@
     "749755": {
       "entry_id": 749755,
       "gw": 13,
-      "points": 9,
-      "net_points": 9,
+      "points": 44,
+      "net_points": 44,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1041,
@@ -1973,7 +1973,7 @@
           "first_name": "Maxim",
           "second_name": "De Cuyper",
           "element_type": 2,
-          "points": 0
+          "points": 5
         },
         {
           "element": 31,
@@ -1997,7 +1997,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 366,
@@ -2009,7 +2009,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 0
+          "points": 10
         },
         {
           "element": 154,
@@ -2021,7 +2021,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 40,
@@ -2033,7 +2033,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 183,
@@ -2057,7 +2057,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 79,
@@ -2069,7 +2069,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 385,
@@ -2081,7 +2081,7 @@
           "first_name": "James",
           "second_name": "Trafford",
           "element_type": 1,
-          "points": 0
+          "points": 1
         },
         {
           "element": 166,
@@ -2093,7 +2093,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 391,
@@ -2105,7 +2105,7 @@
           "first_name": "Joško",
           "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 0
+          "points": 8
         },
         {
           "element": 334,
@@ -2117,7 +2117,7 @@
           "first_name": "Tarik",
           "second_name": "Muharemović",
           "element_type": 2,
-          "points": 0
+          "points": 1
         }
       ],
       "manager": "Amgad"
@@ -2125,8 +2125,8 @@
     "778545": {
       "entry_id": 778545,
       "gw": 13,
-      "points": 0,
-      "net_points": -4,
+      "points": 46,
+      "net_points": 42,
       "transfer_cost": 4,
       "bank": 33,
       "value": 1014,
@@ -2177,7 +2177,7 @@
           "first_name": "Semi",
           "second_name": "Ajayi",
           "element_type": 2,
-          "points": 0
+          "points": 4
         },
         {
           "element": 453,
@@ -2189,7 +2189,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         },
         {
           "element": 40,
@@ -2201,7 +2201,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -2213,7 +2213,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 366,
@@ -2225,7 +2225,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 0
+          "points": 10
         },
         {
           "element": 166,
@@ -2237,7 +2237,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 346,
@@ -2249,7 +2249,7 @@
           "first_name": "Dominic",
           "second_name": "Calvert-Lewin",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -2261,7 +2261,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 109,
@@ -2273,7 +2273,7 @@
           "first_name": "Bart",
           "second_name": "Verbruggen",
           "element_type": 1,
-          "points": 0
+          "points": 10
         },
         {
           "element": 45,
@@ -2285,7 +2285,7 @@
           "first_name": "John",
           "second_name": "McGinn",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 391,
@@ -2297,7 +2297,7 @@
           "first_name": "Joško",
           "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 0
+          "points": 8
         },
         {
           "element": 330,
@@ -2319,8 +2319,8 @@
     "1697319": {
       "entry_id": 1697319,
       "gw": 13,
-      "points": 1,
-      "net_points": 1,
+      "points": 52,
+      "net_points": 52,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1028,
@@ -2371,7 +2371,7 @@
           "first_name": "Joško",
           "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 0
+          "points": 8
         },
         {
           "element": 154,
@@ -2383,7 +2383,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 68,
@@ -2395,7 +2395,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 40,
@@ -2407,7 +2407,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 453,
@@ -2419,7 +2419,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         },
         {
           "element": 366,
@@ -2431,7 +2431,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 0
+          "points": 10
         },
         {
           "element": 166,
@@ -2443,7 +2443,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -2455,7 +2455,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 250,
@@ -2479,7 +2479,7 @@
           "first_name": "Dominic",
           "second_name": "Calvert-Lewin",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 8,
@@ -2503,7 +2503,7 @@
           "first_name": "Maxim",
           "second_name": "De Cuyper",
           "element_type": 2,
-          "points": 0
+          "points": 5
         }
       ],
       "manager": "Body"
@@ -2511,8 +2511,8 @@
     "9822516": {
       "entry_id": 9822516,
       "gw": 13,
-      "points": 0,
-      "net_points": 0,
+      "points": 40,
+      "net_points": 40,
       "transfer_cost": 0,
       "bank": 6,
       "value": 1032,
@@ -2527,7 +2527,7 @@
           "first_name": "Đorđe",
           "second_name": "Petrović",
           "element_type": 1,
-          "points": 0
+          "points": 7
         },
         {
           "element": 112,
@@ -2551,7 +2551,7 @@
           "first_name": "Maxim",
           "second_name": "De Cuyper",
           "element_type": 2,
-          "points": 0
+          "points": 5
         },
         {
           "element": 8,
@@ -2575,7 +2575,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 40,
@@ -2587,7 +2587,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 154,
@@ -2599,7 +2599,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 286,
@@ -2611,7 +2611,7 @@
           "first_name": "Mohamed",
           "second_name": "Belloumi",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 79,
@@ -2623,7 +2623,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -2635,7 +2635,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 379,
@@ -2647,7 +2647,7 @@
           "first_name": "Alexander",
           "second_name": "Isak",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 111,
@@ -2671,7 +2671,7 @@
           "first_name": "Kiernan",
           "second_name": "Dewsbury-Hall",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 469,
@@ -2683,7 +2683,7 @@
           "first_name": "Neco",
           "second_name": "Williams",
           "element_type": 2,
-          "points": 0
+          "points": 2
         },
         {
           "element": 586,
@@ -2695,7 +2695,7 @@
           "first_name": "Nobel",
           "second_name": "Mendy",
           "element_type": 2,
-          "points": 0
+          "points": 6
         }
       ],
       "manager": "Shika"
@@ -2705,8 +2705,8 @@
     "7999563": {
       "entry_id": 7999563,
       "gw": 13,
-      "points": 0,
-      "net_points": 0,
+      "points": 27,
+      "net_points": 27,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1016,
@@ -2721,7 +2721,7 @@
           "first_name": "Jordan",
           "second_name": "Pickford",
           "element_type": 1,
-          "points": 0
+          "points": 1
         },
         {
           "element": 115,
@@ -2733,7 +2733,7 @@
           "first_name": "Maxim",
           "second_name": "De Cuyper",
           "element_type": 2,
-          "points": 0
+          "points": 5
         },
         {
           "element": 112,
@@ -2781,7 +2781,7 @@
           "first_name": "Bryan",
           "second_name": "Mbeumo",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 40,
@@ -2793,7 +2793,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -2805,7 +2805,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 166,
@@ -2817,7 +2817,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 79,
@@ -2829,7 +2829,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -2841,7 +2841,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 497,
@@ -2877,7 +2877,7 @@
           "first_name": "Joško",
           "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 0
+          "points": 8
         },
         {
           "element": 534,
@@ -2889,7 +2889,7 @@
           "first_name": "Trai",
           "second_name": "Hume",
           "element_type": 2,
-          "points": 0
+          "points": 4
         }
       ],
       "manager": "Ali"
@@ -2897,8 +2897,8 @@
     "7652885": {
       "entry_id": 7652885,
       "gw": 13,
-      "points": 0,
-      "net_points": 0,
+      "points": 36,
+      "net_points": 36,
       "transfer_cost": 0,
       "bank": 82,
       "value": 1028,
@@ -2913,7 +2913,7 @@
           "first_name": "Alisson",
           "second_name": "Becker",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 112,
@@ -2949,7 +2949,7 @@
           "first_name": "Maxim",
           "second_name": "De Cuyper",
           "element_type": 2,
-          "points": 0
+          "points": 5
         },
         {
           "element": 124,
@@ -2961,7 +2961,7 @@
           "first_name": "Pascal",
           "second_name": "Groß",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 68,
@@ -2973,7 +2973,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 366,
@@ -2985,7 +2985,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 0
+          "points": 10
         },
         {
           "element": 480,
@@ -2997,7 +2997,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 0
+          "points": 7
         },
         {
           "element": 79,
@@ -3009,7 +3009,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 379,
@@ -3021,7 +3021,7 @@
           "first_name": "Alexander",
           "second_name": "Isak",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 166,
@@ -3033,7 +3033,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 497,
@@ -3057,7 +3057,7 @@
           "first_name": "Johan",
           "second_name": "Manzambi",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 390,

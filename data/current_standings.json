@@ -1,20 +1,20 @@
 {
   "current_gw": 13,
-  "last_updated": "2026-12-02 02:03:49",
+  "last_updated": "2026-12-03 00:17:24",
   "teams": [
     {
       "name": "The Masterminds",
       "played": 13,
-      "won": 9,
-      "draw": 1,
+      "won": 10,
+      "draw": 0,
       "lost": 3,
-      "gf": 1386,
-      "ga": 1336,
-      "gd": 50,
-      "matchPts": 28,
+      "gf": 1477,
+      "ga": 1389,
+      "gd": 88,
+      "matchPts": 30,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 28
+      "total": 30
     },
     {
       "name": "الاوديسي",
@@ -22,9 +22,9 @@
       "won": 8,
       "draw": 0,
       "lost": 5,
-      "gf": 1456,
-      "ga": 1367,
-      "gd": 89,
+      "gf": 1537,
+      "ga": 1430,
+      "gd": 107,
       "matchPts": 24,
       "bonus": 0,
       "chipBonus": 0,
@@ -36,27 +36,13 @@
       "won": 7,
       "draw": 0,
       "lost": 6,
-      "gf": 1465,
-      "ga": 1341,
-      "gd": 124,
+      "gf": 1540,
+      "ga": 1445,
+      "gd": 95,
       "matchPts": 21,
       "bonus": 0,
       "chipBonus": 0,
       "total": 21
-    },
-    {
-      "name": "The Pharaohs",
-      "played": 13,
-      "won": 6,
-      "draw": 0,
-      "lost": 7,
-      "gf": 1419,
-      "ga": 1407,
-      "gd": 12,
-      "matchPts": 18,
-      "bonus": 0,
-      "chipBonus": 0,
-      "total": 18
     },
     {
       "name": "Royal Authority",
@@ -64,27 +50,27 @@
       "won": 6,
       "draw": 0,
       "lost": 7,
-      "gf": 1328,
-      "ga": 1345,
-      "gd": -17,
+      "gf": 1419,
+      "ga": 1418,
+      "gd": 1,
       "matchPts": 18,
       "bonus": 0,
       "chipBonus": 0,
       "total": 18
     },
     {
-      "name": "Black Tech",
+      "name": "The Pharaohs",
       "played": 13,
-      "won": 5,
-      "draw": 1,
+      "won": 6,
+      "draw": 0,
       "lost": 7,
-      "gf": 1371,
-      "ga": 1414,
-      "gd": -43,
-      "matchPts": 16,
+      "gf": 1492,
+      "ga": 1498,
+      "gd": -6,
+      "matchPts": 18,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 16
+      "total": 18
     },
     {
       "name": "Falcons",
@@ -92,9 +78,23 @@
       "won": 5,
       "draw": 0,
       "lost": 8,
-      "gf": 1322,
-      "ga": 1393,
-      "gd": -71,
+      "gf": 1426,
+      "ga": 1468,
+      "gd": -42,
+      "matchPts": 15,
+      "bonus": 0,
+      "chipBonus": 0,
+      "total": 15
+    },
+    {
+      "name": "Black Tech",
+      "played": 13,
+      "won": 5,
+      "draw": 0,
+      "lost": 8,
+      "gf": 1424,
+      "ga": 1505,
+      "gd": -81,
       "matchPts": 15,
       "bonus": 0,
       "chipBonus": 0,
@@ -106,9 +106,9 @@
       "won": 5,
       "draw": 0,
       "lost": 8,
-      "gf": 1333,
-      "ga": 1477,
-      "gd": -144,
+      "gf": 1396,
+      "ga": 1558,
+      "gd": -162,
       "matchPts": 15,
       "bonus": 0,
       "chipBonus": 0,
@@ -119,82 +119,82 @@
     {
       "name": "Amgad",
       "team": "الاوديسي",
-      "points": 771
+      "points": 806
     },
     {
       "name": "M.Yasser",
       "team": "الزرازير",
-      "points": 767
+      "points": 800
     },
     {
       "name": "Hussein",
       "team": "The Pharaohs",
-      "points": 758
+      "points": 792
     },
     {
       "name": "Body",
       "team": "The Masterminds",
-      "points": 727
-    },
-    {
-      "name": "Saady",
-      "team": "Black Tech",
-      "points": 711
+      "points": 778
     },
     {
       "name": "Nasser",
       "team": "Falcons",
-      "points": 709
+      "points": 762
+    },
+    {
+      "name": "Saady",
+      "team": "Black Tech",
+      "points": 743
     },
     {
       "name": "Abolmagd",
       "team": "الزرازير",
-      "points": 698
+      "points": 740
     },
     {
       "name": "Karim Yasser",
       "team": "الاوديسي",
-      "points": 685
+      "points": 731
     },
     {
       "name": "Shika",
       "team": "The Masterminds",
-      "points": 683
-    },
-    {
-      "name": "Ali",
-      "team": "Boys",
-      "points": 680
-    },
-    {
-      "name": "Omar",
-      "team": "Royal Authority",
-      "points": 668
-    },
-    {
-      "name": "Ahmed Nour",
-      "team": "The Pharaohs",
-      "points": 661
-    },
-    {
-      "name": "Elfiky",
-      "team": "Black Tech",
-      "points": 660
+      "points": 723
     },
     {
       "name": "Mahmoud",
       "team": "Royal Authority",
-      "points": 660
+      "points": 714
+    },
+    {
+      "name": "Ali",
+      "team": "Boys",
+      "points": 707
+    },
+    {
+      "name": "Omar",
+      "team": "Royal Authority",
+      "points": 705
+    },
+    {
+      "name": "Ahmed Nour",
+      "team": "The Pharaohs",
+      "points": 700
     },
     {
       "name": "Magdy",
       "team": "Boys",
-      "points": 653
+      "points": 689
+    },
+    {
+      "name": "Elfiky",
+      "team": "Black Tech",
+      "points": 681
     },
     {
       "name": "Tawheed",
       "team": "Falcons",
-      "points": 613
+      "points": 664
     }
   ],
   "matches": [
@@ -689,18 +689,18 @@
       "gw": 13,
       "home": "The Masterminds",
       "away": "Black Tech",
-      "homePts": 1,
-      "awayPts": 1,
-      "result": "draw",
-      "winner": null,
+      "homePts": 92,
+      "awayPts": 54,
+      "result": "home_win",
+      "winner": "The Masterminds",
       "type": "normal"
     },
     {
       "gw": 13,
       "home": "الاوديسي",
       "away": "Boys",
-      "homePts": 5,
-      "awayPts": 0,
+      "homePts": 86,
+      "awayPts": 63,
       "result": "home_win",
       "winner": "الاوديسي",
       "type": "normal"
@@ -709,8 +709,8 @@
       "gw": 13,
       "home": "الزرازير",
       "away": "Falcons",
-      "homePts": 0,
-      "awayPts": 1,
+      "homePts": 75,
+      "awayPts": 105,
       "result": "away_win",
       "winner": "Falcons",
       "type": "normal"
@@ -719,8 +719,8 @@
       "gw": 13,
       "home": "Royal Authority",
       "away": "The Pharaohs",
-      "homePts": 18,
-      "awayPts": 0,
+      "homePts": 109,
+      "awayPts": 73,
       "result": "home_win",
       "winner": "Royal Authority",
       "type": "normal"
