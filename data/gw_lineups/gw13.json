@@ -195,8 +195,8 @@
     "3492393": {
       "entry_id": 3492393,
       "gw": 13,
-      "points": 32,
-      "net_points": 32,
+      "points": 33,
+      "net_points": 33,
       "transfer_cost": 0,
       "bank": 28,
       "value": 1027,
@@ -223,7 +223,7 @@
           "first_name": "Andrew",
           "second_name": "Robertson",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 449,
@@ -465,7 +465,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 7
+          "points": 8
         },
         {
           "element": 154,
@@ -477,7 +477,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 453,
@@ -581,8 +581,8 @@
     "4696525": {
       "entry_id": 4696525,
       "gw": 13,
-      "points": 52,
-      "net_points": 52,
+      "points": 53,
+      "net_points": 53,
       "transfer_cost": 0,
       "bank": 32,
       "value": 1015,
@@ -669,7 +669,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 7
+          "points": 8
         },
         {
           "element": 68,
@@ -775,8 +775,8 @@
     "1338459": {
       "entry_id": 1338459,
       "gw": 13,
-      "points": 34,
-      "net_points": 34,
+      "points": 32,
+      "net_points": 32,
       "transfer_cost": 0,
       "bank": 28,
       "value": 1030,
@@ -839,7 +839,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 40,
@@ -1161,8 +1161,8 @@
     "4638841": {
       "entry_id": 4638841,
       "gw": 13,
-      "points": 46,
-      "net_points": 46,
+      "points": 51,
+      "net_points": 51,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1016,
@@ -1201,7 +1201,7 @@
           "first_name": "Pedro",
           "second_name": "Porro Sauceda",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 31,
@@ -1237,7 +1237,7 @@
           "first_name": "Mohammed",
           "second_name": "Kudus",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 154,
@@ -1249,7 +1249,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 68,
@@ -1309,7 +1309,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 0
+          "points": 3
         },
         {
           "element": 156,
@@ -1321,7 +1321,7 @@
           "first_name": "Pedro",
           "second_name": "Lomba Neto",
           "element_type": 3,
-          "points": 3
+          "points": 4
         },
         {
           "element": 305,
@@ -1353,8 +1353,8 @@
     "4648250": {
       "entry_id": 4648250,
       "gw": 13,
-      "points": 63,
-      "net_points": 63,
+      "points": 65,
+      "net_points": 65,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1007,
@@ -1417,7 +1417,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 40,
@@ -1501,7 +1501,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 0
+          "points": 3
         },
         {
           "element": 400,
@@ -1547,8 +1547,8 @@
     "92255": {
       "entry_id": 92255,
       "gw": 13,
-      "points": 33,
-      "net_points": 33,
+      "points": 36,
+      "net_points": 36,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1036,
@@ -1563,7 +1563,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 0
+          "points": 3
         },
         {
           "element": 8,
@@ -1739,8 +1739,8 @@
     "1421188": {
       "entry_id": 1421188,
       "gw": 13,
-      "points": 42,
-      "net_points": 42,
+      "points": 45,
+      "net_points": 45,
       "transfer_cost": 0,
       "bank": 5,
       "value": 1019,
@@ -1755,7 +1755,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 0
+          "points": 3
         },
         {
           "element": 115,
@@ -1899,7 +1899,7 @@
           "first_name": "Josh",
           "second_name": "King",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 31,
@@ -1933,8 +1933,8 @@
     "749755": {
       "entry_id": 749755,
       "gw": 13,
-      "points": 44,
-      "net_points": 44,
+      "points": 45,
+      "net_points": 45,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1041,
@@ -1949,7 +1949,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 0
+          "points": 3
         },
         {
           "element": 8,
@@ -2021,7 +2021,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 40,
@@ -2125,8 +2125,8 @@
     "778545": {
       "entry_id": 778545,
       "gw": 13,
-      "points": 46,
-      "net_points": 42,
+      "points": 49,
+      "net_points": 45,
       "transfer_cost": 4,
       "bank": 33,
       "value": 1014,
@@ -2141,7 +2141,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 0
+          "points": 3
         },
         {
           "element": 31,
@@ -2319,8 +2319,8 @@
     "1697319": {
       "entry_id": 1697319,
       "gw": 13,
-      "points": 52,
-      "net_points": 52,
+      "points": 54,
+      "net_points": 54,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1028,
@@ -2335,7 +2335,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 0
+          "points": 3
         },
         {
           "element": 305,
@@ -2383,7 +2383,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 68,
@@ -2467,7 +2467,7 @@
           "first_name": "Bernd",
           "second_name": "Leno",
           "element_type": 1,
-          "points": 0
+          "points": 1
         },
         {
           "element": 346,
@@ -2511,8 +2511,8 @@
     "9822516": {
       "entry_id": 9822516,
       "gw": 13,
-      "points": 40,
-      "net_points": 40,
+      "points": 39,
+      "net_points": 39,
       "transfer_cost": 0,
       "bank": 6,
       "value": 1032,
@@ -2599,7 +2599,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 286,
@@ -2705,8 +2705,8 @@
     "7999563": {
       "entry_id": 7999563,
       "gw": 13,
-      "points": 27,
-      "net_points": 27,
+      "points": 28,
+      "net_points": 28,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1016,
@@ -2769,7 +2769,7 @@
           "first_name": "Mohammed",
           "second_name": "Kudus",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 427,
@@ -2897,8 +2897,8 @@
     "7652885": {
       "entry_id": 7652885,
       "gw": 13,
-      "points": 36,
-      "net_points": 36,
+      "points": 37,
+      "net_points": 37,
       "transfer_cost": 0,
       "bank": 82,
       "value": 1028,
@@ -2997,7 +2997,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 7
+          "points": 8
         },
         {
           "element": 79,

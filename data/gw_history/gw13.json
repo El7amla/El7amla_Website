@@ -6,7 +6,7 @@
     },
     "3492393": {
       "player": "Saady",
-      "points": 32
+      "points": 33
     }
   },
   "Falcons": {
@@ -16,13 +16,13 @@
     },
     "4696525": {
       "player": "Tawheed",
-      "points": 52
+      "points": 53
     }
   },
   "The Pharaohs": {
     "1338459": {
       "player": "Hussein",
-      "points": 34
+      "points": 32
     },
     "3915093": {
       "player": "Ahmed Nour",
@@ -32,51 +32,51 @@
   "Royal Authority": {
     "4638841": {
       "player": "Omar",
-      "points": 46
+      "points": 51
     },
     "4648250": {
       "player": "Mahmoud",
-      "points": 63
+      "points": 65
     }
   },
   "الزرازير": {
     "92255": {
       "player": "M.Yasser",
-      "points": 33
+      "points": 36
     },
     "1421188": {
       "player": "Abolmagd",
-      "points": 42
+      "points": 45
     }
   },
   "الاوديسي": {
     "749755": {
       "player": "Amgad",
-      "points": 44
+      "points": 45
     },
     "778545": {
       "player": "Karim Yasser",
-      "points": 42
+      "points": 45
     }
   },
   "The Masterminds": {
     "1697319": {
       "player": "Body",
-      "points": 52
+      "points": 54
     },
     "9822516": {
       "player": "Shika",
-      "points": 40
+      "points": 39
     }
   },
   "Boys": {
     "7999563": {
       "player": "Ali",
-      "points": 27
+      "points": 28
     },
     "7652885": {
       "player": "Magdy",
-      "points": 36
+      "points": 37
     }
   }
 }
