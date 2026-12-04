@@ -69,7 +69,14 @@
   },
   "Royal Authority": {
     "one_v_one": {
-      "h1": null,
+      "h1": {
+        "gw": 14,
+        "status": "used",
+        "activatedAt": "2026-12-04T23:56:03.241Z",
+        "myPlayer": "Omar",
+        "oppTeam": "الزرازير",
+        "oppPlayer": "Abolmagd"
+      },
       "h2": null
     },
     "bonus3": {
@@ -86,7 +93,10 @@
       "h1": null,
       "h2": null
     },
-    "activeThisGW": null
+    "activeThisGW": {
+      "key": "one_v_one",
+      "gw": 14
+    }
   },
   "الزرازير": {
     "one_v_one": {
