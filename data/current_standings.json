@@ -1,118 +1,118 @@
 {
-  "current_gw": 13,
-  "last_updated": "2026-12-04 13:31:52",
+  "current_gw": 14,
+  "last_updated": "2026-12-05 11:45:28",
   "teams": [
     {
       "name": "The Masterminds",
-      "played": 13,
+      "played": 14,
       "won": 10,
-      "draw": 0,
+      "draw": 1,
       "lost": 3,
-      "gf": 1485,
-      "ga": 1395,
+      "gf": 1481,
+      "ga": 1391,
       "gd": 90,
-      "matchPts": 30,
+      "matchPts": 31,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 30
+      "total": 31
     },
     {
       "name": "الاوديسي",
-      "played": 13,
+      "played": 14,
       "won": 8,
-      "draw": 0,
+      "draw": 1,
       "lost": 5,
       "gf": 1558,
       "ga": 1440,
       "gd": 118,
-      "matchPts": 24,
+      "matchPts": 25,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 24
+      "total": 25
     },
     {
       "name": "الزرازير",
-      "played": 13,
+      "played": 14,
       "won": 7,
-      "draw": 0,
+      "draw": 1,
       "lost": 6,
       "gf": 1555,
       "ga": 1456,
       "gd": 99,
-      "matchPts": 21,
+      "matchPts": 22,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 21
+      "total": 22
     },
     {
       "name": "The Pharaohs",
-      "played": 13,
+      "played": 14,
       "won": 6,
-      "draw": 0,
+      "draw": 1,
       "lost": 7,
       "gf": 1506,
       "ga": 1505,
       "gd": 1,
-      "matchPts": 18,
+      "matchPts": 19,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 18
+      "total": 19
     },
     {
       "name": "Royal Authority",
-      "played": 13,
+      "played": 14,
       "won": 6,
-      "draw": 0,
+      "draw": 1,
       "lost": 7,
       "gf": 1426,
       "ga": 1432,
       "gd": -6,
-      "matchPts": 18,
+      "matchPts": 19,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 18
+      "total": 19
     },
     {
       "name": "Falcons",
-      "played": 13,
+      "played": 14,
       "won": 5,
-      "draw": 0,
+      "draw": 1,
       "lost": 8,
-      "gf": 1437,
-      "ga": 1483,
+      "gf": 1433,
+      "ga": 1479,
       "gd": -46,
-      "matchPts": 15,
+      "matchPts": 16,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 15
+      "total": 16
     },
     {
       "name": "Black Tech",
-      "played": 13,
+      "played": 14,
       "won": 5,
-      "draw": 0,
+      "draw": 1,
       "lost": 8,
       "gf": 1430,
       "ga": 1513,
       "gd": -83,
-      "matchPts": 15,
+      "matchPts": 16,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 15
+      "total": 16
     },
     {
       "name": "Boys",
-      "played": 13,
+      "played": 14,
       "won": 5,
-      "draw": 0,
+      "draw": 1,
       "lost": 8,
       "gf": 1406,
       "ga": 1579,
       "gd": -173,
-      "matchPts": 15,
+      "matchPts": 16,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 15
+      "total": 16
     }
   ],
   "players": [
@@ -134,7 +134,7 @@
     {
       "name": "Body",
       "team": "The Masterminds",
-      "points": 785
+      "points": 781
     },
     {
       "name": "Nasser",
@@ -194,7 +194,7 @@
     {
       "name": "Tawheed",
       "team": "Falcons",
-      "points": 666
+      "points": 662
     }
   ],
   "matches": [
@@ -724,6 +724,53 @@
       "result": "home_win",
       "winner": "Royal Authority",
       "type": "normal"
+    },
+    {
+      "gw": 14,
+      "home": "Boys",
+      "away": "Black Tech",
+      "homePts": 0,
+      "awayPts": 0,
+      "result": "draw",
+      "winner": null,
+      "type": "normal"
+    },
+    {
+      "gw": 14,
+      "home": "The Masterminds",
+      "away": "Falcons",
+      "homePts": -4,
+      "awayPts": -4,
+      "result": "draw",
+      "winner": null,
+      "type": "normal"
+    },
+    {
+      "gw": 14,
+      "home": "الاوديسي",
+      "away": "The Pharaohs",
+      "homePts": 0,
+      "awayPts": 0,
+      "result": "draw",
+      "winner": null,
+      "type": "normal"
+    },
+    {
+      "gw": 14,
+      "home": "الزرازير",
+      "away": "Royal Authority",
+      "homePts": 0,
+      "awayPts": 0,
+      "result": "draw",
+      "winner": null,
+      "type": "1v1",
+      "duel": {
+        "team": "Royal Authority",
+        "myPlayer": "Omar",
+        "oppPlayer": "Abolmagd",
+        "myPts": 0,
+        "oppPts": 0
+      }
     }
   ],
   "transfer_adjustments": [
