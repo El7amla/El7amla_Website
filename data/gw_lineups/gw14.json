@@ -3,8 +3,8 @@
     "43949": {
       "entry_id": 43949,
       "gw": 14,
-      "points": 48,
-      "net_points": 48,
+      "points": 51,
+      "net_points": 51,
       "transfer_cost": 0,
       "bank": 42,
       "value": 1015,
@@ -19,7 +19,7 @@
           "first_name": "David",
           "second_name": "Raya Martín",
           "element_type": 1,
-          "points": 1
+          "points": 3
         },
         {
           "element": 391,
@@ -175,7 +175,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 305,
@@ -195,8 +195,8 @@
     "3492393": {
       "entry_id": 3492393,
       "gw": 14,
-      "points": 22,
-      "net_points": 22,
+      "points": 30,
+      "net_points": 30,
       "transfer_cost": 0,
       "bank": 13,
       "value": 1028,
@@ -211,7 +211,7 @@
           "first_name": "David",
           "second_name": "Raya Martín",
           "element_type": 1,
-          "points": 1
+          "points": 3
         },
         {
           "element": 60,
@@ -247,7 +247,7 @@
           "first_name": "Ezri",
           "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 0
+          "points": 3
         },
         {
           "element": 32,
@@ -389,8 +389,8 @@
     "1102089": {
       "entry_id": 1102089,
       "gw": 14,
-      "points": 54,
-      "net_points": 54,
+      "points": 71,
+      "net_points": 71,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1014,
@@ -417,7 +417,7 @@
           "first_name": "Ezri",
           "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 0
+          "points": 3
         },
         {
           "element": 112,
@@ -429,7 +429,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 8,
@@ -441,7 +441,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 68,
@@ -581,8 +581,8 @@
     "4696525": {
       "entry_id": 4696525,
       "gw": 14,
-      "points": 52,
-      "net_points": 48,
+      "points": 57,
+      "net_points": 53,
       "transfer_cost": 4,
       "bank": 15,
       "value": 1013,
@@ -609,7 +609,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 31,
@@ -621,7 +621,7 @@
           "first_name": "Ezri",
           "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 0
+          "points": 3
         },
         {
           "element": 60,
@@ -775,8 +775,8 @@
     "1338459": {
       "entry_id": 1338459,
       "gw": 14,
-      "points": 42,
-      "net_points": 42,
+      "points": 48,
+      "net_points": 48,
       "transfer_cost": 0,
       "bank": 42,
       "value": 1025,
@@ -803,7 +803,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 60,
@@ -875,7 +875,7 @@
           "first_name": "Martin",
           "second_name": "Ødegaard",
           "element_type": 3,
-          "points": 1
+          "points": 2
         },
         {
           "element": 346,
@@ -947,7 +947,7 @@
           "first_name": "Ezri",
           "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 0
+          "points": 3
         },
         {
           "element": 112,
@@ -959,7 +959,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 2
         }
       ],
       "manager": "Hussein"
@@ -1139,7 +1139,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 112,
@@ -1151,7 +1151,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 2
         }
       ],
       "manager": "Ahmed Nour"
@@ -1161,8 +1161,8 @@
     "4638841": {
       "entry_id": 4638841,
       "gw": 14,
-      "points": 48,
-      "net_points": 48,
+      "points": 54,
+      "net_points": 54,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1012,
@@ -1353,8 +1353,8 @@
     "4648250": {
       "entry_id": 4648250,
       "gw": 14,
-      "points": 64,
-      "net_points": 64,
+      "points": 68,
+      "net_points": 68,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1003,
@@ -1547,8 +1547,8 @@
     "92255": {
       "entry_id": 92255,
       "gw": 14,
-      "points": 43,
-      "net_points": 43,
+      "points": 47,
+      "net_points": 47,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1035,
@@ -1739,8 +1739,8 @@
     "1421188": {
       "entry_id": 1421188,
       "gw": 14,
-      "points": 41,
-      "net_points": 41,
+      "points": 48,
+      "net_points": 48,
       "transfer_cost": 0,
       "bank": 37,
       "value": 1018,
@@ -1755,7 +1755,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 1
+          "points": 3
         },
         {
           "element": 115,
@@ -1779,7 +1779,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 334,
@@ -1911,7 +1911,7 @@
           "first_name": "Ezri",
           "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 0
+          "points": 3
         },
         {
           "element": 305,
@@ -1933,8 +1933,8 @@
     "749755": {
       "entry_id": 749755,
       "gw": 14,
-      "points": 40,
-      "net_points": 40,
+      "points": 43,
+      "net_points": 43,
       "transfer_cost": 0,
       "bank": 6,
       "value": 1042,
@@ -1985,7 +1985,7 @@
           "first_name": "Ezri",
           "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 0
+          "points": 3
         },
         {
           "element": 566,
@@ -2081,7 +2081,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 1
+          "points": 3
         },
         {
           "element": 8,
@@ -2093,7 +2093,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 154,
@@ -2125,8 +2125,8 @@
     "778545": {
       "entry_id": 778545,
       "gw": 14,
-      "points": 56,
-      "net_points": 56,
+      "points": 60,
+      "net_points": 60,
       "transfer_cost": 0,
       "bank": 19,
       "value": 1016,
@@ -2165,7 +2165,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 115,
@@ -2273,7 +2273,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 1
+          "points": 3
         },
         {
           "element": 31,
@@ -2285,7 +2285,7 @@
           "first_name": "Ezri",
           "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 0
+          "points": 3
         },
         {
           "element": 40,
@@ -2319,8 +2319,8 @@
     "1697319": {
       "entry_id": 1697319,
       "gw": 14,
-      "points": 59,
-      "net_points": 55,
+      "points": 65,
+      "net_points": 61,
       "transfer_cost": 4,
       "bank": 2,
       "value": 1026,
@@ -2359,7 +2359,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 391,
@@ -2467,7 +2467,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 1
+          "points": 3
         },
         {
           "element": 411,
@@ -2491,7 +2491,7 @@
           "first_name": "Ezri",
           "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 0
+          "points": 3
         },
         {
           "element": 305,
@@ -2511,8 +2511,8 @@
     "9822516": {
       "entry_id": 9822516,
       "gw": 14,
-      "points": 48,
-      "net_points": 48,
+      "points": 52,
+      "net_points": 52,
       "transfer_cost": 0,
       "bank": 9,
       "value": 1027,
@@ -2539,7 +2539,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 115,
@@ -2671,7 +2671,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 286,
@@ -2705,8 +2705,8 @@
     "7999563": {
       "entry_id": 7999563,
       "gw": 14,
-      "points": 42,
-      "net_points": 42,
+      "points": 46,
+      "net_points": 46,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1010,
@@ -2877,7 +2877,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 534,
@@ -2897,8 +2897,8 @@
     "7652885": {
       "entry_id": 7652885,
       "gw": 14,
-      "points": 46,
-      "net_points": 46,
+      "points": 48,
+      "net_points": 48,
       "transfer_cost": 0,
       "bank": 82,
       "value": 1031,
@@ -3069,7 +3069,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 1
+          "points": 2
         },
         {
           "element": 112,
@@ -3081,7 +3081,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 2
         }
       ],
       "manager": "Magdy"
