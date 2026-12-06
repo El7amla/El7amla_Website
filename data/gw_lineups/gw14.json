@@ -19,7 +19,7 @@
           "first_name": "David",
           "second_name": "Raya Martín",
           "element_type": 1,
-          "points": 0
+          "points": 1
         },
         {
           "element": 391,
@@ -175,7 +175,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 305,
@@ -211,7 +211,7 @@
           "first_name": "David",
           "second_name": "Raya Martín",
           "element_type": 1,
-          "points": 0
+          "points": 1
         },
         {
           "element": 60,
@@ -235,7 +235,7 @@
           "first_name": "Lewis",
           "second_name": "Hall",
           "element_type": 2,
-          "points": 0
+          "points": 2
         },
         {
           "element": 31,
@@ -429,7 +429,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 8,
@@ -441,7 +441,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 68,
@@ -489,7 +489,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 249,
@@ -501,7 +501,7 @@
           "first_name": "Thierno",
           "second_name": "Barry",
           "element_type": 4,
-          "points": 0
+          "points": 8
         },
         {
           "element": 379,
@@ -609,7 +609,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 31,
@@ -803,7 +803,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 60,
@@ -839,7 +839,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -875,7 +875,7 @@
           "first_name": "Martin",
           "second_name": "Ødegaard",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 346,
@@ -959,7 +959,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 0
+          "points": 1
         }
       ],
       "manager": "Hussein"
@@ -1139,7 +1139,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 112,
@@ -1151,7 +1151,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 0
+          "points": 1
         }
       ],
       "manager": "Ahmed Nour"
@@ -1189,7 +1189,7 @@
           "first_name": "Lewis",
           "second_name": "Hall",
           "element_type": 2,
-          "points": 0
+          "points": 2
         },
         {
           "element": 334,
@@ -1237,7 +1237,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 426,
@@ -1369,7 +1369,7 @@
           "first_name": "Lukás",
           "second_name": "Hornícek",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 60,
@@ -1441,7 +1441,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -1513,7 +1513,7 @@
           "first_name": "Lewis",
           "second_name": "Hall",
           "element_type": 2,
-          "points": 0
+          "points": 2
         },
         {
           "element": 212,
@@ -1587,7 +1587,7 @@
           "first_name": "Malick",
           "second_name": "Thiaw",
           "element_type": 2,
-          "points": 0
+          "points": 2
         },
         {
           "element": 34,
@@ -1635,7 +1635,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 52,
@@ -1755,7 +1755,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 0
+          "points": 1
         },
         {
           "element": 115,
@@ -1779,7 +1779,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 334,
@@ -1803,7 +1803,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 427,
@@ -1899,7 +1899,7 @@
           "first_name": "Josh",
           "second_name": "King",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 31,
@@ -2081,7 +2081,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 0
+          "points": 1
         },
         {
           "element": 8,
@@ -2093,7 +2093,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 154,
@@ -2165,7 +2165,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 115,
@@ -2189,7 +2189,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 45,
@@ -2273,7 +2273,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 0
+          "points": 1
         },
         {
           "element": 31,
@@ -2335,7 +2335,7 @@
           "first_name": "Bernd",
           "second_name": "Leno",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 115,
@@ -2359,7 +2359,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 391,
@@ -2407,7 +2407,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 366,
@@ -2467,7 +2467,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 0
+          "points": 1
         },
         {
           "element": 411,
@@ -2539,7 +2539,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 115,
@@ -2587,7 +2587,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 426,
@@ -2671,7 +2671,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 286,
@@ -2721,7 +2721,7 @@
           "first_name": "Jordan",
           "second_name": "Pickford",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 115,
@@ -2769,7 +2769,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 427,
@@ -2877,7 +2877,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 534,
@@ -2889,7 +2889,7 @@
           "first_name": "Trai",
           "second_name": "Hume",
           "element_type": 2,
-          "points": 0
+          "points": 14
         }
       ],
       "manager": "Ali"
@@ -2961,7 +2961,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -3069,7 +3069,7 @@
           "first_name": "Riccardo",
           "second_name": "Calafiori",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 112,
@@ -3081,7 +3081,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 0
+          "points": 1
         }
       ],
       "manager": "Magdy"
