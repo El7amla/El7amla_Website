@@ -86,7 +86,13 @@
       "status": null
     },
     "double_player": {
-      "h1": null,
+      "h1": {
+        "gw": 15,
+        "status": "used",
+        "activatedAt": "2026-12-12T13:10:02.560Z",
+        "doubledPlayer": "Omar",
+        "zeroedPlayer": "Mahmoud"
+      },
       "h2": null
     },
     "borrow": {
@@ -94,8 +100,8 @@
       "h2": null
     },
     "activeThisGW": {
-      "key": "one_v_one",
-      "gw": 14
+      "key": "double_player",
+      "gw": 15
     }
   },
   "الزرازير": {
