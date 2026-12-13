@@ -3,8 +3,8 @@
     "43949": {
       "entry_id": 43949,
       "gw": 15,
-      "points": 0,
-      "net_points": -4,
+      "points": 10,
+      "net_points": 6,
       "transfer_cost": 4,
       "bank": 18,
       "value": 1011,
@@ -195,8 +195,8 @@
     "3492393": {
       "entry_id": 3492393,
       "gw": 15,
-      "points": 0,
-      "net_points": 0,
+      "points": 29,
+      "net_points": 29,
       "transfer_cost": 0,
       "bank": 16,
       "value": 1024,
@@ -331,7 +331,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 572,
@@ -389,8 +389,8 @@
     "1102089": {
       "entry_id": 1102089,
       "gw": 15,
-      "points": 0,
-      "net_points": 0,
+      "points": 17,
+      "net_points": 17,
       "transfer_cost": 0,
       "bank": 16,
       "value": 1014,
@@ -525,7 +525,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 497,
@@ -581,8 +581,8 @@
     "4696525": {
       "entry_id": 4696525,
       "gw": 15,
-      "points": 0,
-      "net_points": 0,
+      "points": 17,
+      "net_points": 17,
       "transfer_cost": 0,
       "bank": 4,
       "value": 1012,
@@ -705,7 +705,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 166,
@@ -775,8 +775,8 @@
     "1338459": {
       "entry_id": 1338459,
       "gw": 15,
-      "points": 0,
-      "net_points": 0,
+      "points": 17,
+      "net_points": 17,
       "transfer_cost": 0,
       "bank": 40,
       "value": 1022,
@@ -911,7 +911,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 497,
@@ -967,8 +967,8 @@
     "3915093": {
       "entry_id": 3915093,
       "gw": 15,
-      "points": 0,
-      "net_points": 0,
+      "points": 5,
+      "net_points": 5,
       "transfer_cost": 0,
       "bank": 4,
       "value": 1012,
@@ -1127,7 +1127,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 1
+          "points": 10
         },
         {
           "element": 60,
@@ -1161,8 +1161,8 @@
     "4638841": {
       "entry_id": 4638841,
       "gw": 15,
-      "points": 0,
-      "net_points": 0,
+      "points": 20,
+      "net_points": 20,
       "transfer_cost": 0,
       "bank": 1,
       "value": 1010,
@@ -1249,7 +1249,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 1
+          "points": 7
         },
         {
           "element": 453,
@@ -1285,7 +1285,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 379,
@@ -1309,7 +1309,7 @@
           "first_name": "Emiliano",
           "second_name": "Martínez Romero",
           "element_type": 1,
-          "points": 1
+          "points": 2
         },
         {
           "element": 68,
@@ -1353,8 +1353,8 @@
     "4648250": {
       "entry_id": 4648250,
       "gw": 15,
-      "points": 0,
-      "net_points": -4,
+      "points": 31,
+      "net_points": 27,
       "transfer_cost": 4,
       "bank": 2,
       "value": 997,
@@ -1381,7 +1381,7 @@
           "first_name": "Joško",
           "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 1
+          "points": 3
         },
         {
           "element": 8,
@@ -1429,7 +1429,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 1
+          "points": 10
         },
         {
           "element": 15,
@@ -1465,7 +1465,7 @@
           "first_name": "Jérémy",
           "second_name": "Doku",
           "element_type": 3,
-          "points": 6
+          "points": 5
         },
         {
           "element": 411,
@@ -1477,7 +1477,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 166,
@@ -1547,8 +1547,8 @@
     "92255": {
       "entry_id": 92255,
       "gw": 15,
-      "points": 0,
-      "net_points": 0,
+      "points": 18,
+      "net_points": 18,
       "transfer_cost": 0,
       "bank": 1,
       "value": 1031,
@@ -1587,7 +1587,7 @@
           "first_name": "Joško",
           "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 1
+          "points": 3
         },
         {
           "element": 115,
@@ -1683,7 +1683,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 109,
@@ -1739,8 +1739,8 @@
     "1421188": {
       "entry_id": 1421188,
       "gw": 15,
-      "points": 0,
-      "net_points": 0,
+      "points": 35,
+      "net_points": 35,
       "transfer_cost": 0,
       "bank": 37,
       "value": 1016,
@@ -1827,7 +1827,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 1
+          "points": 10
         },
         {
           "element": 68,
@@ -1863,7 +1863,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 166,
@@ -1933,8 +1933,8 @@
     "749755": {
       "entry_id": 749755,
       "gw": 15,
-      "points": 0,
-      "net_points": 0,
+      "points": 22,
+      "net_points": 22,
       "transfer_cost": 0,
       "bank": 6,
       "value": 1041,
@@ -2057,7 +2057,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 223,
@@ -2125,8 +2125,8 @@
     "778545": {
       "entry_id": 778545,
       "gw": 15,
-      "points": 0,
-      "net_points": 0,
+      "points": 18,
+      "net_points": 18,
       "transfer_cost": 0,
       "bank": 19,
       "value": 1017,
@@ -2261,7 +2261,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 497,
@@ -2319,8 +2319,8 @@
     "1697319": {
       "entry_id": 1697319,
       "gw": 15,
-      "points": 0,
-      "net_points": 0,
+      "points": 20,
+      "net_points": 20,
       "transfer_cost": 0,
       "bank": 2,
       "value": 1028,
@@ -2431,7 +2431,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 346,
@@ -2491,7 +2491,7 @@
           "first_name": "Joško",
           "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 1
+          "points": 3
         },
         {
           "element": 305,
@@ -2511,8 +2511,8 @@
     "9822516": {
       "entry_id": 9822516,
       "gw": 15,
-      "points": 0,
-      "net_points": -4,
+      "points": 21,
+      "net_points": 17,
       "transfer_cost": 4,
       "bank": 3,
       "value": 1023,
@@ -2635,7 +2635,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 379,
@@ -2705,8 +2705,8 @@
     "7999563": {
       "entry_id": 7999563,
       "gw": 15,
-      "points": 0,
-      "net_points": 0,
+      "points": 27,
+      "net_points": 27,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1011,
@@ -2841,7 +2841,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 497,
@@ -2897,8 +2897,8 @@
     "7652885": {
       "entry_id": 7652885,
       "gw": 15,
-      "points": 0,
-      "net_points": -4,
+      "points": 25,
+      "net_points": 21,
       "transfer_cost": 4,
       "bank": 0,
       "value": 1028,
@@ -2961,7 +2961,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 1
+          "points": 10
         },
         {
           "element": 68,
@@ -3021,7 +3021,7 @@
           "first_name": "Erling",
           "second_name": "Haaland",
           "element_type": 4,
-          "points": 8
+          "points": 6
         },
         {
           "element": 166,
@@ -3069,7 +3069,7 @@
           "first_name": "Rúben",
           "second_name": "dos Santos Gato Alves Dias",
           "element_type": 2,
-          "points": 1
+          "points": 0
         },
         {
           "element": 33,
