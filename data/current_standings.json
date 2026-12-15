@@ -1,6 +1,6 @@
 {
   "current_gw": 15,
-  "last_updated": "2026-12-13 23:12:30",
+  "last_updated": "2026-12-15 07:59:15",
   "teams": [
     {
       "name": "The Masterminds",
@@ -8,9 +8,9 @@
       "won": 10,
       "draw": 0,
       "lost": 5,
-      "gf": 1681,
-      "ga": 1607,
-      "gd": 74,
+      "gf": 1682,
+      "ga": 1611,
+      "gd": 71,
       "matchPts": 30,
       "bonus": 0,
       "chipBonus": 0,
@@ -23,8 +23,8 @@
       "draw": 0,
       "lost": 7,
       "gf": 1783,
-      "ga": 1676,
-      "gd": 107,
+      "ga": 1686,
+      "gd": 97,
       "matchPts": 24,
       "bonus": 0,
       "chipBonus": 0,
@@ -36,9 +36,9 @@
       "won": 8,
       "draw": 0,
       "lost": 7,
-      "gf": 1782,
+      "gf": 1792,
       "ga": 1700,
-      "gd": 82,
+      "gd": 92,
       "matchPts": 24,
       "bonus": 0,
       "chipBonus": 0,
@@ -50,9 +50,9 @@
       "won": 8,
       "draw": 0,
       "lost": 7,
-      "gf": 1636,
-      "ga": 1610,
-      "gd": 26,
+      "gf": 1640,
+      "ga": 1611,
+      "gd": 29,
       "matchPts": 24,
       "bonus": 0,
       "chipBonus": 0,
@@ -65,8 +65,8 @@
       "draw": 0,
       "lost": 8,
       "gf": 1741,
-      "ga": 1749,
-      "gd": -8,
+      "ga": 1751,
+      "gd": -10,
       "matchPts": 21,
       "bonus": 0,
       "chipBonus": 0,
@@ -78,9 +78,9 @@
       "won": 7,
       "draw": 0,
       "lost": 8,
-      "gf": 1641,
+      "gf": 1643,
       "ga": 1791,
-      "gd": -150,
+      "gd": -148,
       "matchPts": 21,
       "bonus": 0,
       "chipBonus": 0,
@@ -142,14 +142,14 @@
       "points": 875
     },
     {
-      "name": "Mahmoud",
-      "team": "Royal Authority",
-      "points": 867
-    },
-    {
       "name": "Abolmagd",
       "team": "الزرازير",
-      "points": 862
+      "points": 872
+    },
+    {
+      "name": "Mahmoud",
+      "team": "Royal Authority",
+      "points": 866
     },
     {
       "name": "Karim Yasser",
@@ -162,14 +162,14 @@
       "points": 834
     },
     {
+      "name": "Ali",
+      "team": "Boys",
+      "points": 822
+    },
+    {
       "name": "Magdy",
       "team": "Boys",
       "points": 821
-    },
-    {
-      "name": "Ali",
-      "team": "Boys",
-      "points": 820
     },
     {
       "name": "Ahmed Nour",
@@ -179,12 +179,12 @@
     {
       "name": "Omar",
       "team": "Royal Authority",
-      "points": 808
+      "points": 810
     },
     {
       "name": "Shika",
       "team": "The Masterminds",
-      "points": 804
+      "points": 805
     },
     {
       "name": "Elfiky",
@@ -787,7 +787,7 @@
       "home": "The Pharaohs",
       "away": "Boys",
       "homePts": 131,
-      "awayPts": 141,
+      "awayPts": 143,
       "result": "away_win",
       "winner": "Boys",
       "type": "normal"
@@ -796,8 +796,8 @@
       "gw": 15,
       "home": "Royal Authority",
       "away": "The Masterminds",
-      "homePts": 88,
-      "awayPts": 83,
+      "homePts": 92,
+      "awayPts": 84,
       "result": "home_win",
       "winner": "Royal Authority",
       "type": "normal"
@@ -806,7 +806,7 @@
       "gw": 15,
       "home": "الزرازير",
       "away": "الاوديسي",
-      "homePts": 132,
+      "homePts": 142,
       "awayPts": 122,
       "result": "home_win",
       "winner": "الزرازير",

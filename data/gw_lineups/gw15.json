@@ -343,7 +343,7 @@
           "first_name": "Konstantinos",
           "second_name": "Tzolakis",
           "element_type": 1,
-          "points": 0
+          "points": 10
         },
         {
           "element": 68,
@@ -729,7 +729,7 @@
           "first_name": "Konstantinos",
           "second_name": "Tzolakis",
           "element_type": 1,
-          "points": 0
+          "points": 10
         },
         {
           "element": 124,
@@ -765,7 +765,7 @@
           "first_name": "Ryan",
           "second_name": "Giles",
           "element_type": 2,
-          "points": 0
+          "points": 10
         }
       ],
       "manager": "Tawheed"
@@ -1161,8 +1161,8 @@
     "4638841": {
       "entry_id": 4638841,
       "gw": 15,
-      "points": 44,
-      "net_points": 44,
+      "points": 46,
+      "net_points": 46,
       "transfer_cost": 0,
       "bank": 1,
       "value": 1010,
@@ -1237,7 +1237,7 @@
           "first_name": "Mohammed",
           "second_name": "Kudus",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 154,
@@ -1353,8 +1353,8 @@
     "4648250": {
       "entry_id": 4648250,
       "gw": 15,
-      "points": 87,
-      "net_points": 83,
+      "points": 86,
+      "net_points": 82,
       "transfer_cost": 4,
       "bank": 2,
       "value": 997,
@@ -1739,8 +1739,8 @@
     "1421188": {
       "entry_id": 1421188,
       "gw": 15,
-      "points": 70,
-      "net_points": 70,
+      "points": 80,
+      "net_points": 80,
       "transfer_cost": 0,
       "bank": 37,
       "value": 1016,
@@ -1755,7 +1755,7 @@
           "first_name": "Konstantinos",
           "second_name": "Tzolakis",
           "element_type": 1,
-          "points": 0
+          "points": 10
         },
         {
           "element": 115,
@@ -2511,8 +2511,8 @@
     "9822516": {
       "entry_id": 9822516,
       "gw": 15,
-      "points": 32,
-      "net_points": 28,
+      "points": 33,
+      "net_points": 29,
       "transfer_cost": 4,
       "bank": 3,
       "value": 1023,
@@ -2611,7 +2611,7 @@
           "first_name": "Mohamed",
           "second_name": "Belloumi",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 170,
@@ -2695,7 +2695,7 @@
           "first_name": "Nobel",
           "second_name": "Mendy",
           "element_type": 2,
-          "points": 0
+          "points": 8
         }
       ],
       "manager": "Shika"
@@ -2705,8 +2705,8 @@
     "7999563": {
       "entry_id": 7999563,
       "gw": 15,
-      "points": 58,
-      "net_points": 58,
+      "points": 60,
+      "net_points": 60,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1011,
@@ -2805,7 +2805,7 @@
           "first_name": "Mohammed",
           "second_name": "Kudus",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 53,
