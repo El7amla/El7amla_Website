@@ -3,8 +3,8 @@
     "43949": {
       "entry_id": 43949,
       "gw": 16,
-      "points": 0,
-      "net_points": -4,
+      "points": 34,
+      "net_points": 30,
       "transfer_cost": 4,
       "bank": 2,
       "value": 1009,
@@ -175,7 +175,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 3
         },
         {
           "element": 305,
@@ -195,8 +195,8 @@
     "3492393": {
       "entry_id": 3492393,
       "gw": 16,
-      "points": 0,
-      "net_points": 0,
+      "points": 36,
+      "net_points": 36,
       "transfer_cost": 0,
       "bank": 43,
       "value": 1023,
@@ -389,8 +389,8 @@
     "1102089": {
       "entry_id": 1102089,
       "gw": 16,
-      "points": 0,
-      "net_points": -4,
+      "points": 26,
+      "net_points": 22,
       "transfer_cost": 4,
       "bank": 0,
       "value": 1008,
@@ -429,7 +429,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 3
         },
         {
           "element": 8,
@@ -581,8 +581,8 @@
     "4696525": {
       "entry_id": 4696525,
       "gw": 16,
-      "points": 0,
-      "net_points": -4,
+      "points": 25,
+      "net_points": 21,
       "transfer_cost": 4,
       "bank": 7,
       "value": 1012,
@@ -741,7 +741,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 1
+          "points": 6
         },
         {
           "element": 305,
@@ -775,8 +775,8 @@
     "1338459": {
       "entry_id": 1338459,
       "gw": 16,
-      "points": 0,
-      "net_points": 0,
+      "points": 66,
+      "net_points": 66,
       "transfer_cost": 0,
       "bank": 41,
       "value": 1022,
@@ -959,7 +959,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 3
         }
       ],
       "manager": "Hussein"
@@ -967,8 +967,8 @@
     "3915093": {
       "entry_id": 3915093,
       "gw": 16,
-      "points": 0,
-      "net_points": 0,
+      "points": 47,
+      "net_points": 47,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1012,
@@ -1055,7 +1055,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 1
+          "points": 6
         },
         {
           "element": 70,
@@ -1161,8 +1161,8 @@
     "4638841": {
       "entry_id": 4638841,
       "gw": 16,
-      "points": 0,
-      "net_points": 0,
+      "points": 37,
+      "net_points": 37,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1007,
@@ -1297,7 +1297,7 @@
           "first_name": "Alexander",
           "second_name": "Isak",
           "element_type": 4,
-          "points": 1
+          "points": 2
         },
         {
           "element": 496,
@@ -1309,7 +1309,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 1
+          "points": 2
         },
         {
           "element": 16,
@@ -1353,8 +1353,8 @@
     "4648250": {
       "entry_id": 4648250,
       "gw": 16,
-      "points": 0,
-      "net_points": -4,
+      "points": 39,
+      "net_points": 35,
       "transfer_cost": 4,
       "bank": 12,
       "value": 994,
@@ -1405,7 +1405,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 3
         },
         {
           "element": 480,
@@ -1501,7 +1501,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 1
+          "points": 2
         },
         {
           "element": 166,
@@ -1547,8 +1547,8 @@
     "92255": {
       "entry_id": 92255,
       "gw": 16,
-      "points": 0,
-      "net_points": 0,
+      "points": 38,
+      "net_points": 38,
       "transfer_cost": 0,
       "bank": 38,
       "value": 1032,
@@ -1647,7 +1647,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 1
+          "points": 6
         },
         {
           "element": 124,
@@ -1695,7 +1695,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 1
+          "points": 2
         },
         {
           "element": 45,
@@ -1739,8 +1739,8 @@
     "1421188": {
       "entry_id": 1421188,
       "gw": 16,
-      "points": 0,
-      "net_points": 0,
+      "points": 80,
+      "net_points": 80,
       "transfer_cost": 0,
       "bank": 21,
       "value": 1016,
@@ -1933,8 +1933,8 @@
     "749755": {
       "entry_id": 749755,
       "gw": 16,
-      "points": 0,
-      "net_points": 0,
+      "points": 48,
+      "net_points": 48,
       "transfer_cost": 0,
       "bank": 6,
       "value": 1040,
@@ -2033,7 +2033,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 1
+          "points": 6
         },
         {
           "element": 127,
@@ -2081,7 +2081,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 1
+          "points": 2
         },
         {
           "element": 154,
@@ -2125,8 +2125,8 @@
     "778545": {
       "entry_id": 778545,
       "gw": 16,
-      "points": 0,
-      "net_points": -4,
+      "points": 75,
+      "net_points": 71,
       "transfer_cost": 4,
       "bank": 4,
       "value": 1019,
@@ -2273,7 +2273,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 1
+          "points": 2
         },
         {
           "element": 391,
@@ -2297,7 +2297,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 1
+          "points": 6
         },
         {
           "element": 566,
@@ -2319,8 +2319,8 @@
     "1697319": {
       "entry_id": 1697319,
       "gw": 16,
-      "points": 0,
-      "net_points": 0,
+      "points": 44,
+      "net_points": 44,
       "transfer_cost": 0,
       "bank": 33,
       "value": 1025,
@@ -2335,7 +2335,7 @@
           "first_name": "Antonín",
           "second_name": "Kinský",
           "element_type": 1,
-          "points": 1
+          "points": 2
         },
         {
           "element": 115,
@@ -2407,7 +2407,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 1
+          "points": 6
         },
         {
           "element": 40,
@@ -2511,8 +2511,8 @@
     "9822516": {
       "entry_id": 9822516,
       "gw": 16,
-      "points": 0,
-      "net_points": 0,
+      "points": 33,
+      "net_points": 33,
       "transfer_cost": 0,
       "bank": 2,
       "value": 1022,
@@ -2575,7 +2575,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 1
+          "points": 6
         },
         {
           "element": 40,
@@ -2705,8 +2705,8 @@
     "7999563": {
       "entry_id": 7999563,
       "gw": 16,
-      "points": 0,
-      "net_points": -4,
+      "points": 41,
+      "net_points": 37,
       "transfer_cost": 4,
       "bank": 26,
       "value": 1012,
@@ -2877,7 +2877,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 3
         },
         {
           "element": 534,
@@ -2897,8 +2897,8 @@
     "7652885": {
       "entry_id": 7652885,
       "gw": 16,
-      "points": 0,
-      "net_points": -8,
+      "points": 25,
+      "net_points": 17,
       "transfer_cost": 8,
       "bank": 1,
       "value": 1020,
@@ -3069,7 +3069,7 @@
           "first_name": "Jan Paul",
           "second_name": "van Hecke",
           "element_type": 2,
-          "points": 1
+          "points": 3
         },
         {
           "element": 33,
