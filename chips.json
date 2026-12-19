@@ -27,3 +27,35 @@
     "activeThisGW": null
   }
 }
+  "The Masterminds": {
+    "one_v_one": {
+      "h1": {
+        "gw": 6,
+        "status": "used",
+        "activatedAt": "2026-10-10T07:16:34.893Z",
+        "myPlayer": "Shika",
+        "oppTeam": "Black Tech",
+        "oppPlayer": "Elfiky"
+      },
+      "h2": null
+    },
+    "bonus3": {
+      "used": true,
+      "gw": 16,
+      "won": null,
+      "status": "used",
+      "activatedAt": "2026-12-19T10:55:00.000Z"
+    },
+    "double_player": {
+      "h1": null,
+      "h2": null
+    },
+    "borrow": {
+      "h1": null,
+      "h2": null
+    },
+    "activeThisGW": {
+      "key": "bonus3",
+      "gw": 16
+    }
+  }
