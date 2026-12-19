@@ -1,6 +1,6 @@
 {
-  "current_gw": 15,
-  "last_updated": "2026-12-16 03:30:11",
+  "current_gw": 16,
+  "last_updated": "2026-12-19 11:00:47",
   "teams": [
     {
       "name": "The Masterminds",
@@ -18,27 +18,13 @@
     },
     {
       "name": "الاوديسي",
-      "played": 15,
+      "played": 14,
       "won": 8,
       "draw": 0,
-      "lost": 7,
-      "gf": 1787,
-      "ga": 1686,
-      "gd": 101,
-      "matchPts": 24,
-      "bonus": 0,
-      "chipBonus": 0,
-      "total": 24
-    },
-    {
-      "name": "الزرازير",
-      "played": 15,
-      "won": 8,
-      "draw": 0,
-      "lost": 7,
-      "gf": 1792,
-      "ga": 1704,
-      "gd": 88,
+      "lost": 6,
+      "gf": 1661,
+      "ga": 1544,
+      "gd": 117,
       "matchPts": 24,
       "bonus": 0,
       "chipBonus": 0,
@@ -71,6 +57,20 @@
       "bonus": 0,
       "chipBonus": 0,
       "total": 24
+    },
+    {
+      "name": "الزرازير",
+      "played": 14,
+      "won": 7,
+      "draw": 0,
+      "lost": 7,
+      "gf": 1650,
+      "ga": 1578,
+      "gd": 72,
+      "matchPts": 21,
+      "bonus": 0,
+      "chipBonus": 0,
+      "total": 21
     },
     {
       "name": "Falcons",
@@ -142,11 +142,6 @@
       "points": 874
     },
     {
-      "name": "Abolmagd",
-      "team": "الزرازير",
-      "points": 872
-    },
-    {
       "name": "Karim Yasser",
       "team": "الاوديسي",
       "points": 866
@@ -185,6 +180,11 @@
       "name": "Shika",
       "team": "The Masterminds",
       "points": 806
+    },
+    {
+      "name": "Abolmagd",
+      "team": "الزرازير",
+      "points": 792
     },
     {
       "name": "Elfiky",
@@ -800,16 +800,6 @@
       "awayPts": 88,
       "result": "home_win",
       "winner": "Royal Authority",
-      "type": "normal"
-    },
-    {
-      "gw": 15,
-      "home": "الزرازير",
-      "away": "الاوديسي",
-      "homePts": 142,
-      "awayPts": 126,
-      "result": "home_win",
-      "winner": "الزرازير",
       "type": "normal"
     }
   ],
