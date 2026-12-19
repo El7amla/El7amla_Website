@@ -803,6 +803,15 @@
       border:1px solid rgba(251,191,36,.3);
     }
 
+    /* full-match score note shown under a 1v1 score (NEW) */
+    .full-note {
+      display:block;
+      font-size:.62rem;
+      font-weight:400;
+      color:var(--text-muted);
+      margin-top:2px;
+    }
+
     .state-box {
       text-align:center;
       padding:60px 20px;
@@ -1186,6 +1195,47 @@ function teamsEqual(a, b) {
 function getTeamMeta(name) {
   const key = Object.keys(TEAM_META).find(k => teamsEqual(k, name));
   return TEAM_META[key] || { color: "#64748b", em: "⚽" };
+}
+
+/*
+  1v1 DISPLAY HELPER (NEW)
+
+  For a "1v1" match, homePts / awayPts hold the FULL team totals,
+  while the winner is decided by match.duel. The score shown in
+  the history table must therefore be the DUEL score.
+
+  duel.team is the team that ACTIVATED the chip — it is not
+  necessarily the home team, so we map it onto home/away.
+*/
+function getDuelDisplay(match) {
+
+  if (
+    !match ||
+    String(match.type).toLowerCase() !== "1v1" ||
+    !match.duel
+  ) {
+    return null;
+  }
+
+  const d = match.duel;
+  const duelIsHome = teamsEqual(d.team, match.home);
+
+  const homePts = Number(duelIsHome ? d.myPts  : d.oppPts);
+  const awayPts = Number(duelIsHome ? d.oppPts : d.myPts);
+
+  if (!Number.isFinite(homePts) || !Number.isFinite(awayPts)) {
+    return null;
+  }
+
+  return {
+    homePts,
+    awayPts,
+    homePlayer: duelIsHome ? d.myPlayer  : d.oppPlayer,
+    awayPlayer: duelIsHome ? d.oppPlayer : d.myPlayer,
+    fullHome:   match.homePts,
+    fullAway:   match.awayPts
+  };
+
 }
 
 /*
@@ -2216,9 +2266,19 @@ function renderMatchRows(matches, teamName, teamData, rank, meta) {
   matches.forEach(m => {
     const isHome = teamsEqual(m.home, teamName);
     const opp = isHome ? m.away : m.home;
-    const myPts = isHome ? m.homePts : m.awayPts;
-    const oppPts = isHome ? m.awayPts : m.homePts;
     const oppMeta = getTeamMeta(opp);
+
+    // 1v1 FIX: for a 1v1 match the displayed score is the DUEL score
+    // (the two duelling players), not the full team totals.
+    const duel = getDuelDisplay(m);
+
+    let myPts  = isHome ? m.homePts : m.awayPts;
+    let oppPts = isHome ? m.awayPts : m.homePts;
+
+    if (duel) {
+      myPts  = isHome ? duel.homePts : duel.awayPts;
+      oppPts = isHome ? duel.awayPts : duel.homePts;
+    }
 
     let resultClass = "", resultBadge = "", mp = 0;
 
@@ -2245,24 +2305,41 @@ function renderMatchRows(matches, teamName, teamData, rank, meta) {
 
     let bonusPts = 0;
     let khawasHtml = "—";
-    const chips = getChipsForTeamGW(chipsByGW, teamName, m.gw);
+    let chips = getChipsForTeamGW(chipsByGW, teamName, m.gw);
 
-    if (chips.length) {
-      const labels = chips.map(c => {
-        if (c.chip === "bonus3") {
-          if (c.won) { bonusPts += 3; return "🚀 X3 (+3)"; }
-          return "🚀 X3";
-        }
-        if (c.chip === "one_v_one") return "⚔️ 1v1";
-        if (c.chip === "double_player") return "✖️2";
-        if (c.chip === "borrow") return "🔁 استعارة";
-        return escapeHtml(c.chip);
-      });
+    // When the match was a 1v1, show who duelled whom (for BOTH teams,
+    // not only the one that activated the chip) instead of the generic label.
+    if (duel) {
+      chips = chips.filter(c => c.chip !== "one_v_one");
+    }
+
+    const labels = chips.map(c => {
+      if (c.chip === "bonus3") {
+        if (c.won) { bonusPts += 3; return "🚀 X3 (+3)"; }
+        return "🚀 X3";
+      }
+      if (c.chip === "one_v_one") return "⚔️ 1v1";
+      if (c.chip === "double_player") return "✖️2";
+      if (c.chip === "borrow") return "🔁 استعارة";
+      return escapeHtml(c.chip);
+    });
+
+    if (duel) {
+      const myPlayer  = isHome ? duel.homePlayer : duel.awayPlayer;
+      const oppPlayer = isHome ? duel.awayPlayer : duel.homePlayer;
+      labels.unshift(`⚔️ 1v1: ${escapeHtml(myPlayer)} ضد ${escapeHtml(oppPlayer)}`);
+    }
+
+    if (labels.length) {
       khawasHtml = `<span class="bonus-chip">${labels.join("، ")}</span>`;
     }
 
     const gwTotal = mp + bonusPts;
     runTotal += gwTotal;
+
+    const fullNote = duel
+      ? `<span class="full-note">الماتش كامل: ${isHome ? duel.fullHome : duel.fullAway} - ${isHome ? duel.fullAway : duel.fullHome}</span>`
+      : "";
 
     rows += `
       <tr class="${resultClass}">
@@ -2273,7 +2350,7 @@ function renderMatchRows(matches, teamName, teamData, rank, meta) {
             <span style="color:${oppMeta.color};font-weight:800">${escapeHtml(opp)}</span>
           </div>
         </td>
-        <td class="hide-sm">${myPts ?? "—"}</td>
+        <td class="hide-sm">${myPts ?? "—"}${fullNote}</td>
         <td class="hide-sm">${oppPts ?? "—"}</td>
         <td>${resultBadge}</td>
         <td class="mp-cell">+${mp}</td>
