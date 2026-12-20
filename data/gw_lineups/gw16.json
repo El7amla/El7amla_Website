@@ -3,8 +3,8 @@
     "43949": {
       "entry_id": 43949,
       "gw": 16,
-      "points": 34,
-      "net_points": 30,
+      "points": 77,
+      "net_points": 73,
       "transfer_cost": 4,
       "bank": 2,
       "value": 1009,
@@ -67,7 +67,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 15,
@@ -195,8 +195,8 @@
     "3492393": {
       "entry_id": 3492393,
       "gw": 16,
-      "points": 36,
-      "net_points": 36,
+      "points": 65,
+      "net_points": 65,
       "transfer_cost": 0,
       "bank": 43,
       "value": 1023,
@@ -389,8 +389,8 @@
     "1102089": {
       "entry_id": 1102089,
       "gw": 16,
-      "points": 26,
-      "net_points": 22,
+      "points": 58,
+      "net_points": 54,
       "transfer_cost": 4,
       "bank": 0,
       "value": 1008,
@@ -465,7 +465,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 426,
@@ -581,8 +581,8 @@
     "4696525": {
       "entry_id": 4696525,
       "gw": 16,
-      "points": 25,
-      "net_points": 21,
+      "points": 60,
+      "net_points": 56,
       "transfer_cost": 4,
       "bank": 7,
       "value": 1012,
@@ -657,7 +657,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 68,
@@ -775,8 +775,8 @@
     "1338459": {
       "entry_id": 1338459,
       "gw": 16,
-      "points": 66,
-      "net_points": 66,
+      "points": 87,
+      "net_points": 87,
       "transfer_cost": 0,
       "bank": 41,
       "value": 1022,
@@ -839,7 +839,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 124,
@@ -967,8 +967,8 @@
     "3915093": {
       "entry_id": 3915093,
       "gw": 16,
-      "points": 47,
-      "net_points": 47,
+      "points": 75,
+      "net_points": 75,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1012,
@@ -1161,8 +1161,8 @@
     "4638841": {
       "entry_id": 4638841,
       "gw": 16,
-      "points": 37,
-      "net_points": 37,
+      "points": 88,
+      "net_points": 88,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1007,
@@ -1353,8 +1353,8 @@
     "4648250": {
       "entry_id": 4648250,
       "gw": 16,
-      "points": 39,
-      "net_points": 35,
+      "points": 68,
+      "net_points": 64,
       "transfer_cost": 4,
       "bank": 12,
       "value": 994,
@@ -1417,7 +1417,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 40,
@@ -1547,8 +1547,8 @@
     "92255": {
       "entry_id": 92255,
       "gw": 16,
-      "points": 38,
-      "net_points": 38,
+      "points": 68,
+      "net_points": 68,
       "transfer_cost": 0,
       "bank": 38,
       "value": 1032,
@@ -1739,8 +1739,8 @@
     "1421188": {
       "entry_id": 1421188,
       "gw": 16,
-      "points": 80,
-      "net_points": 80,
+      "points": 94,
+      "net_points": 94,
       "transfer_cost": 0,
       "bank": 21,
       "value": 1016,
@@ -1933,8 +1933,8 @@
     "749755": {
       "entry_id": 749755,
       "gw": 16,
-      "points": 48,
-      "net_points": 48,
+      "points": 78,
+      "net_points": 78,
       "transfer_cost": 0,
       "bank": 6,
       "value": 1040,
@@ -2125,8 +2125,8 @@
     "778545": {
       "entry_id": 778545,
       "gw": 16,
-      "points": 75,
-      "net_points": 71,
+      "points": 119,
+      "net_points": 115,
       "transfer_cost": 4,
       "bank": 4,
       "value": 1019,
@@ -2319,8 +2319,8 @@
     "1697319": {
       "entry_id": 1697319,
       "gw": 16,
-      "points": 44,
-      "net_points": 44,
+      "points": 60,
+      "net_points": 60,
       "transfer_cost": 0,
       "bank": 33,
       "value": 1025,
@@ -2511,8 +2511,8 @@
     "9822516": {
       "entry_id": 9822516,
       "gw": 16,
-      "points": 33,
-      "net_points": 33,
+      "points": 57,
+      "net_points": 57,
       "transfer_cost": 0,
       "bank": 2,
       "value": 1022,
@@ -2705,8 +2705,8 @@
     "7999563": {
       "entry_id": 7999563,
       "gw": 16,
-      "points": 41,
-      "net_points": 37,
+      "points": 73,
+      "net_points": 69,
       "transfer_cost": 4,
       "bank": 26,
       "value": 1012,
@@ -2897,8 +2897,8 @@
     "7652885": {
       "entry_id": 7652885,
       "gw": 16,
-      "points": 25,
-      "net_points": 17,
+      "points": 60,
+      "net_points": 52,
       "transfer_cost": 8,
       "bank": 1,
       "value": 1020,
@@ -2997,7 +2997,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 3
+          "points": 2
         },
         {
           "element": 411,
