@@ -3,8 +3,8 @@
     "43949": {
       "entry_id": 43949,
       "gw": 16,
-      "points": 77,
-      "net_points": 73,
+      "points": 78,
+      "net_points": 74,
       "transfer_cost": 4,
       "bank": 2,
       "value": 1009,
@@ -139,7 +139,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 497,
@@ -379,7 +379,7 @@
           "first_name": "Johan",
           "second_name": "Manzambi",
           "element_type": 3,
-          "points": 0
+          "points": 11
         }
       ],
       "manager": "Saady"
@@ -389,8 +389,8 @@
     "1102089": {
       "entry_id": 1102089,
       "gw": 16,
-      "points": 58,
-      "net_points": 54,
+      "points": 56,
+      "net_points": 52,
       "transfer_cost": 4,
       "bank": 0,
       "value": 1008,
@@ -581,8 +581,8 @@
     "4696525": {
       "entry_id": 4696525,
       "gw": 16,
-      "points": 60,
-      "net_points": 56,
+      "points": 61,
+      "net_points": 57,
       "transfer_cost": 4,
       "bank": 7,
       "value": 1012,
@@ -717,7 +717,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 572,
@@ -775,8 +775,8 @@
     "1338459": {
       "entry_id": 1338459,
       "gw": 16,
-      "points": 87,
-      "net_points": 87,
+      "points": 86,
+      "net_points": 86,
       "transfer_cost": 0,
       "bank": 41,
       "value": 1022,
@@ -967,8 +967,8 @@
     "3915093": {
       "entry_id": 3915093,
       "gw": 16,
-      "points": 75,
-      "net_points": 75,
+      "points": 77,
+      "net_points": 77,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1012,
@@ -1079,7 +1079,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 79,
@@ -1139,7 +1139,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 534,
@@ -1161,8 +1161,8 @@
     "4638841": {
       "entry_id": 4638841,
       "gw": 16,
-      "points": 88,
-      "net_points": 88,
+      "points": 92,
+      "net_points": 92,
       "transfer_cost": 0,
       "bank": 3,
       "value": 1007,
@@ -1177,7 +1177,7 @@
           "first_name": "Emiliano",
           "second_name": "Martínez Romero",
           "element_type": 1,
-          "points": 0
+          "points": 1
         },
         {
           "element": 115,
@@ -1249,7 +1249,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 68,
@@ -1273,7 +1273,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -1353,8 +1353,8 @@
     "4648250": {
       "entry_id": 4648250,
       "gw": 16,
-      "points": 68,
-      "net_points": 64,
+      "points": 69,
+      "net_points": 65,
       "transfer_cost": 4,
       "bank": 12,
       "value": 994,
@@ -1429,7 +1429,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 15,
@@ -1513,7 +1513,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 175,
@@ -1547,8 +1547,8 @@
     "92255": {
       "entry_id": 92255,
       "gw": 16,
-      "points": 68,
-      "net_points": 68,
+      "points": 70,
+      "net_points": 70,
       "transfer_cost": 0,
       "bank": 38,
       "value": 1032,
@@ -1635,7 +1635,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 366,
@@ -1707,7 +1707,7 @@
           "first_name": "John",
           "second_name": "McGinn",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 175,
@@ -1731,7 +1731,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         }
       ],
       "manager": "M.Yasser"
@@ -1739,8 +1739,8 @@
     "1421188": {
       "entry_id": 1421188,
       "gw": 16,
-      "points": 94,
-      "net_points": 94,
+      "points": 98,
+      "net_points": 98,
       "transfer_cost": 0,
       "bank": 21,
       "value": 1016,
@@ -1827,7 +1827,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -1875,7 +1875,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 572,
@@ -1933,8 +1933,8 @@
     "749755": {
       "entry_id": 749755,
       "gw": 16,
-      "points": 78,
-      "net_points": 78,
+      "points": 80,
+      "net_points": 80,
       "transfer_cost": 0,
       "bank": 6,
       "value": 1040,
@@ -2009,7 +2009,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -2093,7 +2093,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 166,
@@ -2105,7 +2105,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 31,
@@ -2125,8 +2125,8 @@
     "778545": {
       "entry_id": 778545,
       "gw": 16,
-      "points": 119,
-      "net_points": 115,
+      "points": 123,
+      "net_points": 119,
       "transfer_cost": 4,
       "bank": 4,
       "value": 1019,
@@ -2201,7 +2201,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -2237,7 +2237,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 346,
@@ -2319,8 +2319,8 @@
     "1697319": {
       "entry_id": 1697319,
       "gw": 16,
-      "points": 60,
-      "net_points": 60,
+      "points": 64,
+      "net_points": 64,
       "transfer_cost": 0,
       "bank": 33,
       "value": 1025,
@@ -2419,7 +2419,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 15,
@@ -2455,7 +2455,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 250,
@@ -2511,8 +2511,8 @@
     "9822516": {
       "entry_id": 9822516,
       "gw": 16,
-      "points": 57,
-      "net_points": 57,
+      "points": 59,
+      "net_points": 59,
       "transfer_cost": 0,
       "bank": 2,
       "value": 1022,
@@ -2587,7 +2587,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 124,
@@ -2683,7 +2683,7 @@
           "first_name": "João Pedro",
           "second_name": "Junqueira de Jesus",
           "element_type": 4,
-          "points": 0
+          "points": 1
         },
         {
           "element": 534,
@@ -2705,8 +2705,8 @@
     "7999563": {
       "entry_id": 7999563,
       "gw": 16,
-      "points": 73,
-      "net_points": 69,
+      "points": 75,
+      "net_points": 71,
       "transfer_cost": 4,
       "bank": 26,
       "value": 1012,
@@ -2793,7 +2793,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -2897,8 +2897,8 @@
     "7652885": {
       "entry_id": 7652885,
       "gw": 16,
-      "points": 60,
-      "net_points": 52,
+      "points": 61,
+      "net_points": 53,
       "transfer_cost": 8,
       "bank": 1,
       "value": 1020,
@@ -2961,7 +2961,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 68,
@@ -3057,7 +3057,7 @@
           "first_name": "Johan",
           "second_name": "Manzambi",
           "element_type": 3,
-          "points": 0
+          "points": 11
         },
         {
           "element": 112,
@@ -3081,7 +3081,7 @@
           "first_name": "Tyrone",
           "second_name": "Mings",
           "element_type": 2,
-          "points": 0
+          "points": 1
         }
       ],
       "manager": "Magdy"
