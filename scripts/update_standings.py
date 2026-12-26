@@ -753,7 +753,22 @@ def get_chip_slot(
         return slot
 
     return None
-
+  def refund_later_mutual_1v1(chips: dict, home: str, away: str, gw: int) -> bool:
+    """After deadline: keep earlier 1v1, clear the later team's slot so chip returns."""
+    home_duel = get_chip_slot(chips, home, "one_v_one", gw)
+    away_duel = get_chip_slot(chips, away, "one_v_one", gw)
+    if not (home_duel and away_duel):
+        return False
+    hk = half_key(gw)
+    h_at = home_duel.get("activatedAt") or ""
+    a_at = away_duel.get("activatedAt") or ""
+    loser = away if h_at <= a_at else home
+    chips[loser]["one_v_one"][hk] = None
+    act = chips[loser].get("activeThisGW") or {}
+    if act.get("gw") == gw and act.get("key") == "one_v_one":
+        chips[loser]["activeThisGW"] = None
+    log.info(f"GW{gw}: refunded 1v1 for {loser} (second activation)")
+    return True
 
 # ─────────────────────────────────────────────
 # FIXTURE / 1v1 HELPERS
