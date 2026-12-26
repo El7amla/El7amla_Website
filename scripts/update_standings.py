@@ -825,7 +825,7 @@ def get_1v1_duel_for_match(
         gw,
     )
 
-       # Both activated → keep the earlier activation only
+    # Both activated → keep the earlier activation only
     if home_duel and away_duel:
         h_at = home_duel.get("activatedAt") or ""
         a_at = away_duel.get("activatedAt") or ""
