@@ -168,7 +168,7 @@
       },
       "h2": null
     },
-        "bonus3": {
+    "bonus3": {
       "used": true,
       "gw": 16,
       "won": false,
@@ -187,7 +187,8 @@
       "key": "bonus3",
       "gw": 16
     }
-      "Boys": {
+  },
+  "Boys": {
     "one_v_one": {
       "h1": {
         "gw": 17,
@@ -217,45 +218,5 @@
       "key": "one_v_one",
       "gw": 17
     }
-  }
-    "bonus3": {
-      "used": false,
-      "gw": null,
-      "won": null,
-      "status": null
-    },
-    "double_player": {
-      "h1": null,
-      "h2": null
-    },
-    "borrow": {
-      "h1": null,
-      "h2": null
-    },
-    "activeThisGW": {
-      "key": "one_v_one",
-      "gw": 6
-    }
-  },
-  "Boys": {
-    "one_v_one": {
-      "h1": null,
-      "h2": null
-    },
-    "bonus3": {
-      "used": false,
-      "gw": null,
-      "won": null,
-      "status": null
-    },
-    "double_player": {
-      "h1": null,
-      "h2": null
-    },
-    "borrow": {
-      "h1": null,
-      "h2": null
-    },
-    "activeThisGW": null
   }
 }
