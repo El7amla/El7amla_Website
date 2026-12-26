@@ -810,16 +810,22 @@ def get_1v1_duel_for_match(
         gw,
     )
 
-    # Both activated
+       # Both activated → keep the earlier activation only
     if home_duel and away_duel:
-
-        log.info(
-            f"GW{gw}: 1v1 mutual activation "
-            f"{home} vs {away} — both canceled"
-        )
-
-        return None
-
+        h_at = home_duel.get("activatedAt") or ""
+        a_at = away_duel.get("activatedAt") or ""
+        if h_at <= a_at:
+            log.info(
+                f"GW{gw}: 1v1 conflict {home} vs {away} — "
+                f"keep {home} (earlier), ignore {away}"
+            )
+            away_duel = None
+        else:
+            log.info(
+                f"GW{gw}: 1v1 conflict {home} vs {away} — "
+                f"keep {away} (earlier), ignore {home}"
+            )
+            home_duel = None
     if home_duel:
 
         team = home
