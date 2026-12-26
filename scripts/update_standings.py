@@ -753,7 +753,7 @@ def get_chip_slot(
         return slot
 
     return None
-  def refund_later_mutual_1v1(chips: dict, home: str, away: str, gw: int) -> bool:
+def refund_later_mutual_1v1(chips: dict, home: str, away: str, gw: int) -> bool:
     """After deadline: keep earlier 1v1, clear the later team's slot so chip returns."""
     home_duel = get_chip_slot(chips, home, "one_v_one", gw)
     away_duel = get_chip_slot(chips, away, "one_v_one", gw)
