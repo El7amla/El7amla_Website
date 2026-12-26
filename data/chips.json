@@ -168,6 +168,25 @@
       },
       "h2": null
     },
+        "bonus3": {
+      "used": true,
+      "gw": 16,
+      "won": false,
+      "status": "used",
+      "activatedAt": "2026-12-19T10:58:00.000Z"
+    },
+    "double_player": {
+      "h1": null,
+      "h2": null
+    },
+    "borrow": {
+      "h1": null,
+      "h2": null
+    },
+    "activeThisGW": {
+      "key": "bonus3",
+      "gw": 16
+    }
     "bonus3": {
       "used": false,
       "gw": null,
