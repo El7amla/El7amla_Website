@@ -1,6 +1,6 @@
 {
   "current_gw": 17,
-  "last_updated": "2026-12-27 00:09:17",
+  "last_updated": "2026-12-27 21:54:33",
   "teams": [
     {
       "name": "الزرازير",
@@ -8,9 +8,23 @@
       "won": 10,
       "draw": 0,
       "lost": 7,
-      "gf": 2060,
-      "ga": 1904,
-      "gd": 156,
+      "gf": 2110,
+      "ga": 1963,
+      "gd": 147,
+      "matchPts": 30,
+      "bonus": 0,
+      "chipBonus": 0,
+      "total": 30
+    },
+    {
+      "name": "Royal Authority",
+      "played": 17,
+      "won": 10,
+      "draw": 0,
+      "lost": 7,
+      "gf": 1945,
+      "ga": 1835,
+      "gd": 110,
       "matchPts": 30,
       "bonus": 0,
       "chipBonus": 0,
@@ -22,9 +36,9 @@
       "won": 10,
       "draw": 0,
       "lost": 7,
-      "gf": 1916,
-      "ga": 1908,
-      "gd": 8,
+      "gf": 1939,
+      "ga": 1974,
+      "gd": -35,
       "matchPts": 30,
       "bonus": 0,
       "chipBonus": 0,
@@ -36,23 +50,9 @@
       "won": 9,
       "draw": 0,
       "lost": 8,
-      "gf": 2053,
-      "ga": 1887,
-      "gd": 166,
-      "matchPts": 27,
-      "bonus": 0,
-      "chipBonus": 0,
-      "total": 27
-    },
-    {
-      "name": "Royal Authority",
-      "played": 17,
-      "won": 9,
-      "draw": 0,
-      "lost": 8,
-      "gf": 1870,
-      "ga": 1820,
-      "gd": 50,
+      "gf": 2097,
+      "ga": 1960,
+      "gd": 137,
       "matchPts": 27,
       "bonus": 0,
       "chipBonus": 0,
@@ -64,27 +64,13 @@
       "won": 9,
       "draw": 0,
       "lost": 8,
-      "gf": 2008,
-      "ga": 1991,
-      "gd": 17,
+      "gf": 2067,
+      "ga": 2041,
+      "gd": 26,
       "matchPts": 27,
       "bonus": 0,
       "chipBonus": 0,
       "total": 27
-    },
-    {
-      "name": "Black Tech",
-      "played": 17,
-      "won": 7,
-      "draw": 0,
-      "lost": 10,
-      "gf": 1859,
-      "ga": 1942,
-      "gd": -83,
-      "matchPts": 21,
-      "bonus": 0,
-      "chipBonus": 0,
-      "total": 21
     },
     {
       "name": "Falcons",
@@ -92,9 +78,9 @@
       "won": 7,
       "draw": 0,
       "lost": 10,
-      "gf": 1839,
-      "ga": 1936,
-      "gd": -97,
+      "gf": 1912,
+      "ga": 1980,
+      "gd": -68,
       "matchPts": 21,
       "bonus": 0,
       "chipBonus": 0,
@@ -106,95 +92,109 @@
       "won": 7,
       "draw": 0,
       "lost": 10,
-      "gf": 1869,
-      "ga": 2086,
-      "gd": -217,
+      "gf": 1935,
+      "ga": 2109,
+      "gd": -174,
       "matchPts": 21,
       "bonus": 0,
       "chipBonus": 0,
       "total": 21
+    },
+    {
+      "name": "Black Tech",
+      "played": 17,
+      "won": 6,
+      "draw": 0,
+      "lost": 11,
+      "gf": 1874,
+      "ga": 2017,
+      "gd": -143,
+      "matchPts": 18,
+      "bonus": 0,
+      "chipBonus": 0,
+      "total": 18
     }
   ],
   "players": [
     {
-      "name": "M.Yasser",
-      "team": "الزرازير",
-      "points": 1038
-    },
-    {
       "name": "Hussein",
       "team": "The Pharaohs",
-      "points": 1036
+      "points": 1087
+    },
+    {
+      "name": "M.Yasser",
+      "team": "الزرازير",
+      "points": 1063
     },
     {
       "name": "Amgad",
       "team": "الاوديسي",
-      "points": 1033
-    },
-    {
-      "name": "Body",
-      "team": "The Masterminds",
-      "points": 1031
+      "points": 1050
     },
     {
       "name": "Abolmagd",
       "team": "الزرازير",
-      "points": 1022
+      "points": 1047
     },
     {
       "name": "Karim Yasser",
       "team": "الاوديسي",
-      "points": 1020
+      "points": 1047
+    },
+    {
+      "name": "Body",
+      "team": "The Masterminds",
+      "points": 1043
     },
     {
       "name": "Mahmoud",
       "team": "Royal Authority",
-      "points": 978
-    },
-    {
-      "name": "Ahmed Nour",
-      "team": "The Pharaohs",
-      "points": 972
-    },
-    {
-      "name": "Ali",
-      "team": "Boys",
-      "points": 968
+      "points": 1011
     },
     {
       "name": "Nasser",
       "team": "Falcons",
-      "points": 963
+      "points": 994
     },
     {
-      "name": "Saady",
-      "team": "Black Tech",
-      "points": 946
+      "name": "Ali",
+      "team": "Boys",
+      "points": 982
+    },
+    {
+      "name": "Ahmed Nour",
+      "team": "The Pharaohs",
+      "points": 980
     },
     {
       "name": "Omar",
       "team": "Royal Authority",
-      "points": 925
-    },
-    {
-      "name": "Elfiky",
-      "team": "Black Tech",
-      "points": 913
-    },
-    {
-      "name": "Shika",
-      "team": "The Masterminds",
-      "points": 909
+      "points": 967
     },
     {
       "name": "Magdy",
       "team": "Boys",
-      "points": 901
+      "points": 953
+    },
+    {
+      "name": "Saady",
+      "team": "Black Tech",
+      "points": 948
+    },
+    {
+      "name": "Elfiky",
+      "team": "Black Tech",
+      "points": 926
+    },
+    {
+      "name": "Shika",
+      "team": "The Masterminds",
+      "points": 920
     },
     {
       "name": "Tawheed",
       "team": "Falcons",
-      "points": 876
+      "points": 918
     }
   ],
   "matches": [
@@ -863,18 +863,18 @@
       "gw": 17,
       "home": "Black Tech",
       "away": "Royal Authority",
-      "homePts": 94,
-      "awayPts": 69,
-      "result": "home_win",
-      "winner": "Black Tech",
+      "homePts": 109,
+      "awayPts": 144,
+      "result": "away_win",
+      "winner": "Royal Authority",
       "type": "normal"
     },
     {
       "gw": 17,
       "home": "الزرازير",
       "away": "The Pharaohs",
-      "homePts": 97,
-      "awayPts": 73,
+      "homePts": 147,
+      "awayPts": 132,
       "result": "home_win",
       "winner": "الزرازير",
       "type": "normal"
@@ -883,8 +883,8 @@
       "gw": 17,
       "home": "الاوديسي",
       "away": "Falcons",
-      "homePts": 66,
-      "awayPts": 71,
+      "homePts": 110,
+      "awayPts": 144,
       "result": "away_win",
       "winner": "Falcons",
       "type": "normal"
@@ -893,8 +893,8 @@
       "gw": 17,
       "home": "The Masterminds",
       "away": "Boys",
-      "homePts": 100,
-      "awayPts": 95,
+      "homePts": 123,
+      "awayPts": 161,
       "result": "away_win",
       "winner": "Boys",
       "type": "1v1",
@@ -902,8 +902,8 @@
         "team": "Boys",
         "myPlayer": "Ali",
         "oppPlayer": "Body",
-        "myPts": 71,
-        "oppPts": 62
+        "myPts": 85,
+        "oppPts": 74
       }
     }
   ],
