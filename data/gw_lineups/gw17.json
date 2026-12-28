@@ -195,8 +195,8 @@
     "3492393": {
       "entry_id": 3492393,
       "gw": 17,
-      "points": 47,
-      "net_points": 47,
+      "points": 48,
+      "net_points": 48,
       "transfer_cost": 0,
       "bank": 18,
       "value": 1026,
@@ -226,20 +226,8 @@
           "points": 4
         },
         {
-          "element": 31,
-          "position": 3,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Konsa",
-          "first_name": "Ezri",
-          "second_name": "Konsa Ngoyo",
-          "element_type": 2,
-          "points": 0
-        },
-        {
           "element": 115,
-          "position": 4,
+          "position": 3,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -251,7 +239,7 @@
         },
         {
           "element": 334,
-          "position": 5,
+          "position": 4,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -262,20 +250,8 @@
           "points": 1
         },
         {
-          "element": 124,
-          "position": 6,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Groß",
-          "first_name": "Pascal",
-          "second_name": "Groß",
-          "element_type": 3,
-          "points": 3
-        },
-        {
           "element": 95,
-          "position": 7,
+          "position": 5,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -284,6 +260,30 @@
           "second_name": "Ouattara",
           "element_type": 3,
           "points": 1
+        },
+        {
+          "element": 53,
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Manzambi",
+          "first_name": "Johan",
+          "second_name": "Manzambi",
+          "element_type": 3,
+          "points": 8
+        },
+        {
+          "element": 124,
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Groß",
+          "first_name": "Pascal",
+          "second_name": "Groß",
+          "element_type": 3,
+          "points": 3
         },
         {
           "element": 68,
@@ -298,32 +298,20 @@
           "points": 2
         },
         {
-          "element": 53,
+          "element": 79,
           "position": 9,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Manzambi",
-          "first_name": "Johan",
-          "second_name": "Manzambi",
-          "element_type": 3,
-          "points": 8
-        },
-        {
-          "element": 106,
-          "position": 10,
-          "multiplier": 2,
-          "is_captain": true,
-          "is_vice_captain": false,
-          "player": "Thiago",
-          "first_name": "Igor Thiago",
-          "second_name": "Nascimento Rodrigues",
+          "player": "Evanilson",
+          "first_name": "Francisco Evanilson",
+          "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 2
+          "points": 1
         },
         {
           "element": 411,
-          "position": 11,
+          "position": 10,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": true,
@@ -332,6 +320,18 @@
           "second_name": "Haaland",
           "element_type": 4,
           "points": 12
+        },
+        {
+          "element": 106,
+          "position": 11,
+          "multiplier": 2,
+          "is_captain": true,
+          "is_vice_captain": false,
+          "player": "Thiago",
+          "first_name": "Igor Thiago",
+          "second_name": "Nascimento Rodrigues",
+          "element_type": 4,
+          "points": 2
         },
         {
           "element": 572,
@@ -346,16 +346,16 @@
           "points": 4
         },
         {
-          "element": 79,
+          "element": 31,
           "position": 13,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Evanilson",
-          "first_name": "Francisco Evanilson",
-          "second_name": "de Lima Barbosa",
-          "element_type": 4,
-          "points": 1
+          "player": "Konsa",
+          "first_name": "Ezri",
+          "second_name": "Konsa Ngoyo",
+          "element_type": 2,
+          "points": 0
         },
         {
           "element": 449,
@@ -389,8 +389,8 @@
     "1102089": {
       "entry_id": 1102089,
       "gw": 17,
-      "points": 71,
-      "net_points": 67,
+      "points": 76,
+      "net_points": 72,
       "transfer_cost": 4,
       "bank": 2,
       "value": 1006,
@@ -408,26 +408,26 @@
           "points": 7
         },
         {
-          "element": 31,
-          "position": 2,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Konsa",
-          "first_name": "Ezri",
-          "second_name": "Konsa Ngoyo",
-          "element_type": 2,
-          "points": 0
-        },
-        {
           "element": 534,
-          "position": 3,
+          "position": 2,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
           "player": "Hume",
           "first_name": "Trai",
           "second_name": "Hume",
+          "element_type": 2,
+          "points": 5
+        },
+        {
+          "element": 305,
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Davis",
+          "first_name": "Leif",
+          "second_name": "Davis",
           "element_type": 2,
           "points": 5
         },
@@ -552,16 +552,16 @@
           "points": 6
         },
         {
-          "element": 305,
+          "element": 31,
           "position": 14,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Davis",
-          "first_name": "Leif",
-          "second_name": "Davis",
+          "player": "Konsa",
+          "first_name": "Ezri",
+          "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 5
+          "points": 0
         },
         {
           "element": 175,
@@ -1353,8 +1353,8 @@
     "4648250": {
       "entry_id": 4648250,
       "gw": 17,
-      "points": 80,
-      "net_points": 80,
+      "points": 82,
+      "net_points": 82,
       "transfer_cost": 0,
       "bank": 5,
       "value": 991,
@@ -1372,16 +1372,16 @@
           "points": 2
         },
         {
-          "element": 534,
+          "element": 88,
           "position": 2,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Hume",
-          "first_name": "Trai",
-          "second_name": "Hume",
+          "player": "Kayode",
+          "first_name": "Michael",
+          "second_name": "Kayode",
           "element_type": 2,
-          "points": 5
+          "points": 6
         },
         {
           "element": 115,
@@ -1396,28 +1396,28 @@
           "points": 10
         },
         {
-          "element": 88,
+          "element": 534,
           "position": 4,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Kayode",
-          "first_name": "Michael",
-          "second_name": "Kayode",
+          "player": "Hume",
+          "first_name": "Trai",
+          "second_name": "Hume",
           "element_type": 2,
-          "points": 6
+          "points": 5
         },
         {
-          "element": 367,
+          "element": 127,
           "position": 5,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Gakpo",
-          "first_name": "Cody",
-          "second_name": "Gakpo",
+          "player": "Gomez",
+          "first_name": "Diego",
+          "second_name": "Gómez Amarilla",
           "element_type": 3,
-          "points": 0
+          "points": 2
         },
         {
           "element": 40,
@@ -1456,20 +1456,8 @@
           "points": 3
         },
         {
-          "element": 165,
-          "position": 9,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "João Pedro",
-          "first_name": "João Pedro",
-          "second_name": "Junqueira de Jesus",
-          "element_type": 4,
-          "points": 17
-        },
-        {
           "element": 411,
-          "position": 10,
+          "position": 9,
           "multiplier": 2,
           "is_captain": true,
           "is_vice_captain": false,
@@ -1478,6 +1466,18 @@
           "second_name": "Haaland",
           "element_type": 4,
           "points": 12
+        },
+        {
+          "element": 165,
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "João Pedro",
+          "first_name": "João Pedro",
+          "second_name": "Junqueira de Jesus",
+          "element_type": 4,
+          "points": 17
         },
         {
           "element": 106,
@@ -1504,16 +1504,16 @@
           "points": 0
         },
         {
-          "element": 127,
+          "element": 367,
           "position": 13,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Gomez",
-          "first_name": "Diego",
-          "second_name": "Gómez Amarilla",
+          "player": "Gakpo",
+          "first_name": "Cody",
+          "second_name": "Gakpo",
           "element_type": 3,
-          "points": 2
+          "points": 0
         },
         {
           "element": 332,
@@ -1547,8 +1547,8 @@
     "92255": {
       "entry_id": 92255,
       "gw": 17,
-      "points": 71,
-      "net_points": 71,
+      "points": 73,
+      "net_points": 73,
       "transfer_cost": 0,
       "bank": 10,
       "value": 1017,
@@ -1566,8 +1566,20 @@
           "points": 7
         },
         {
-          "element": 8,
+          "element": 115,
           "position": 2,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "De Cuyper",
+          "first_name": "Maxim",
+          "second_name": "De Cuyper",
+          "element_type": 2,
+          "points": 10
+        },
+        {
+          "element": 8,
+          "position": 3,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1579,7 +1591,7 @@
         },
         {
           "element": 64,
-          "position": 3,
+          "position": 4,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1590,20 +1602,20 @@
           "points": 2
         },
         {
-          "element": 115,
-          "position": 4,
+          "element": 127,
+          "position": 5,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "De Cuyper",
-          "first_name": "Maxim",
-          "second_name": "De Cuyper",
-          "element_type": 2,
-          "points": 10
+          "player": "Gomez",
+          "first_name": "Diego",
+          "second_name": "Gómez Amarilla",
+          "element_type": 3,
+          "points": 2
         },
         {
           "element": 95,
-          "position": 5,
+          "position": 6,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1615,7 +1627,7 @@
         },
         {
           "element": 156,
-          "position": 6,
+          "position": 7,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1627,7 +1639,7 @@
         },
         {
           "element": 426,
-          "position": 7,
+          "position": 8,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1638,32 +1650,8 @@
           "points": 6
         },
         {
-          "element": 52,
-          "position": 8,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Alysson",
-          "first_name": "Alysson Edward Franco",
-          "second_name": "da Rocha dos Santos",
-          "element_type": 3,
-          "points": 0
-        },
-        {
-          "element": 106,
-          "position": 9,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": true,
-          "player": "Thiago",
-          "first_name": "Igor Thiago",
-          "second_name": "Nascimento Rodrigues",
-          "element_type": 4,
-          "points": 2
-        },
-        {
           "element": 411,
-          "position": 10,
+          "position": 9,
           "multiplier": 2,
           "is_captain": true,
           "is_vice_captain": false,
@@ -1675,7 +1663,7 @@
         },
         {
           "element": 165,
-          "position": 11,
+          "position": 10,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1684,6 +1672,18 @@
           "second_name": "Junqueira de Jesus",
           "element_type": 4,
           "points": 17
+        },
+        {
+          "element": 106,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": true,
+          "player": "Thiago",
+          "first_name": "Igor Thiago",
+          "second_name": "Nascimento Rodrigues",
+          "element_type": 4,
+          "points": 2
         },
         {
           "element": 572,
@@ -1698,16 +1698,16 @@
           "points": 4
         },
         {
-          "element": 127,
+          "element": 52,
           "position": 13,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Gomez",
-          "first_name": "Diego",
-          "second_name": "Gómez Amarilla",
+          "player": "Alysson",
+          "first_name": "Alysson Edward Franco",
+          "second_name": "da Rocha dos Santos",
           "element_type": 3,
-          "points": 2
+          "points": 0
         },
         {
           "element": 330,
