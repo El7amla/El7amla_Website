@@ -211,10 +211,11 @@
       "h2": null
     },
     "bonus3": {
-      "used": false,
-      "gw": null,
+      "used": true,
+      "gw": 18,
       "won": null,
-      "status": null
+      "status": "used",
+      "activatedAt": "2026-12-29T17:23:15.368Z"
     },
     "double_player": {
       "h1": null,
@@ -225,8 +226,8 @@
       "h2": null
     },
     "activeThisGW": {
-      "key": "one_v_one",
-      "gw": 17
+      "key": "bonus3",
+      "gw": 18
     }
   }
 }
