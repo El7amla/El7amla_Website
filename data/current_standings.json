@@ -1,30 +1,44 @@
 {
-  "current_gw": 17,
-  "last_updated": "2026-12-28 19:35:37",
+  "current_gw": 18,
+  "last_updated": "2026-12-29 18:58:11",
   "teams": [
     {
       "name": "الزرازير",
-      "played": 17,
+      "played": 18,
       "won": 10,
-      "draw": 0,
+      "draw": 1,
       "lost": 7,
       "gf": 2112,
       "ga": 1963,
       "gd": 149,
-      "matchPts": 30,
+      "matchPts": 31,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 30
+      "total": 31
     },
     {
       "name": "Royal Authority",
-      "played": 17,
+      "played": 18,
       "won": 10,
-      "draw": 0,
+      "draw": 1,
       "lost": 7,
       "gf": 1947,
       "ga": 1836,
       "gd": 111,
+      "matchPts": 31,
+      "bonus": 0,
+      "chipBonus": 0,
+      "total": 31
+    },
+    {
+      "name": "The Pharaohs",
+      "played": 18,
+      "won": 10,
+      "draw": 0,
+      "lost": 8,
+      "gf": 2067,
+      "ga": 2039,
+      "gd": 28,
       "matchPts": 30,
       "bonus": 0,
       "chipBonus": 0,
@@ -32,13 +46,13 @@
     },
     {
       "name": "The Masterminds",
-      "played": 17,
+      "played": 18,
       "won": 10,
       "draw": 0,
-      "lost": 7,
-      "gf": 1939,
+      "lost": 8,
+      "gf": 1935,
       "ga": 1974,
-      "gd": -35,
+      "gd": -39,
       "matchPts": 30,
       "bonus": 0,
       "chipBonus": 0,
@@ -46,40 +60,40 @@
     },
     {
       "name": "الاوديسي",
-      "played": 17,
+      "played": 18,
       "won": 9,
-      "draw": 0,
+      "draw": 1,
       "lost": 8,
       "gf": 2097,
       "ga": 1965,
       "gd": 132,
-      "matchPts": 27,
+      "matchPts": 28,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 27
+      "total": 28
     },
     {
-      "name": "The Pharaohs",
-      "played": 17,
-      "won": 9,
+      "name": "Boys",
+      "played": 18,
+      "won": 8,
       "draw": 0,
-      "lost": 8,
-      "gf": 2067,
-      "ga": 2043,
-      "gd": 24,
-      "matchPts": 27,
+      "lost": 10,
+      "gf": 1931,
+      "ga": 2105,
+      "gd": -174,
+      "matchPts": 24,
       "bonus": 0,
-      "chipBonus": 0,
+      "chipBonus": 3,
       "total": 27
     },
     {
       "name": "Falcons",
-      "played": 17,
+      "played": 18,
       "won": 7,
       "draw": 0,
-      "lost": 10,
-      "gf": 1917,
-      "ga": 1980,
+      "lost": 11,
+      "gf": 1913,
+      "ga": 1976,
       "gd": -63,
       "matchPts": 21,
       "bonus": 0,
@@ -87,32 +101,18 @@
       "total": 21
     },
     {
-      "name": "Boys",
-      "played": 17,
-      "won": 7,
-      "draw": 0,
-      "lost": 10,
-      "gf": 1935,
-      "ga": 2109,
-      "gd": -174,
-      "matchPts": 21,
-      "bonus": 0,
-      "chipBonus": 0,
-      "total": 21
-    },
-    {
       "name": "Black Tech",
-      "played": 17,
+      "played": 18,
       "won": 6,
-      "draw": 0,
+      "draw": 1,
       "lost": 11,
       "gf": 1875,
       "ga": 2019,
       "gd": -144,
-      "matchPts": 18,
+      "matchPts": 19,
       "bonus": 0,
       "chipBonus": 0,
-      "total": 18
+      "total": 19
     }
   ],
   "players": [
@@ -154,7 +154,7 @@
     {
       "name": "Nasser",
       "team": "Falcons",
-      "points": 999
+      "points": 995
     },
     {
       "name": "Ali",
@@ -172,13 +172,13 @@
       "points": 967
     },
     {
-      "name": "Magdy",
-      "team": "Boys",
-      "points": 953
-    },
-    {
       "name": "Saady",
       "team": "Black Tech",
+      "points": 949
+    },
+    {
+      "name": "Magdy",
+      "team": "Boys",
       "points": 949
     },
     {
@@ -187,14 +187,14 @@
       "points": 926
     },
     {
-      "name": "Shika",
-      "team": "The Masterminds",
-      "points": 920
-    },
-    {
       "name": "Tawheed",
       "team": "Falcons",
       "points": 918
+    },
+    {
+      "name": "Shika",
+      "team": "The Masterminds",
+      "points": 916
     }
   ],
   "matches": [
@@ -904,6 +904,60 @@
         "oppPlayer": "Body",
         "myPts": 85,
         "oppPts": 74
+      }
+    },
+    {
+      "gw": 18,
+      "home": "Black Tech",
+      "away": "الزرازير",
+      "homePts": 0,
+      "awayPts": 0,
+      "result": "draw",
+      "winner": null,
+      "type": "1v1",
+      "duel": {
+        "team": "Black Tech",
+        "myPlayer": "Elfiky",
+        "oppPlayer": "Abolmagd",
+        "myPts": 0,
+        "oppPts": 0
+      }
+    },
+    {
+      "gw": 18,
+      "home": "الاوديسي",
+      "away": "Royal Authority",
+      "homePts": 0,
+      "awayPts": 0,
+      "result": "draw",
+      "winner": null,
+      "type": "normal"
+    },
+    {
+      "gw": 18,
+      "home": "The Masterminds",
+      "away": "The Pharaohs",
+      "homePts": -4,
+      "awayPts": 0,
+      "result": "away_win",
+      "winner": "The Pharaohs",
+      "type": "normal"
+    },
+    {
+      "gw": 18,
+      "home": "Boys",
+      "away": "Falcons",
+      "homePts": -4,
+      "awayPts": -4,
+      "result": "home_win",
+      "winner": "Boys",
+      "type": "1v1",
+      "duel": {
+        "team": "Falcons",
+        "myPlayer": "Nasser",
+        "oppPlayer": "Ali",
+        "myPts": -4,
+        "oppPts": 0
       }
     }
   ],
