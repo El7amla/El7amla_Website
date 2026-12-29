@@ -2,7 +2,14 @@
   "_comment": "Chip activations. Written only by the Worker (worker/src). Single source of truth read by scripts/update_standings.py. First half GW1-19, second half GW20-35.",
   "Black Tech": {
     "one_v_one": {
-      "h1": null,
+      "h1": {
+        "gw": 18,
+        "status": "used",
+        "activatedAt": "2026-12-29T17:55:44.023Z",
+        "myPlayer": "Elfiky",
+        "oppTeam": "الزرازير",
+        "oppPlayer": "Abolmagd"
+      },
       "h2": null
     },
     "bonus3": {
@@ -21,8 +28,8 @@
       "h2": null
     },
     "activeThisGW": {
-      "key": "bonus3",
-      "gw": 7
+      "key": "one_v_one",
+      "gw": 18
     }
   },
   "Falcons": {
