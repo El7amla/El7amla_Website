@@ -19,7 +19,7 @@
           "first_name": "David",
           "second_name": "Raya Martín",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 112,
@@ -55,7 +55,7 @@
           "first_name": "António João",
           "second_name": "Pereira de Albuquerque Tavares da Silva",
           "element_type": 2,
-          "points": 0
+          "points": 9
         },
         {
           "element": 480,
@@ -67,7 +67,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 0
+          "points": 8
         },
         {
           "element": 15,
@@ -79,7 +79,7 @@
           "first_name": "Martin",
           "second_name": "Ødegaard",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 105,
@@ -91,7 +91,7 @@
           "first_name": "Jaidon",
           "second_name": "Anthony",
           "element_type": 3,
-          "points": 0
+          "points": 8
         },
         {
           "element": 427,
@@ -103,7 +103,7 @@
           "first_name": "Bryan",
           "second_name": "Mbeumo",
           "element_type": 3,
-          "points": 0
+          "points": 5
         },
         {
           "element": 79,
@@ -115,7 +115,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -139,7 +139,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 497,
@@ -211,7 +211,7 @@
           "first_name": "David",
           "second_name": "Raya Martín",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 60,
@@ -235,7 +235,7 @@
           "first_name": "Ezri",
           "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 115,
@@ -283,7 +283,7 @@
           "first_name": "Dango",
           "second_name": "Ouattara",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 68,
@@ -295,7 +295,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 53,
@@ -307,7 +307,7 @@
           "first_name": "Johan",
           "second_name": "Manzambi",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 106,
@@ -319,7 +319,7 @@
           "first_name": "Igor Thiago",
           "second_name": "Nascimento Rodrigues",
           "element_type": 4,
-          "points": 0
+          "points": 15
         },
         {
           "element": 411,
@@ -355,7 +355,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 449,
@@ -367,7 +367,7 @@
           "first_name": "Lewis",
           "second_name": "Hall",
           "element_type": 2,
-          "points": 0
+          "points": 3
         },
         {
           "element": 453,
@@ -379,7 +379,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         }
       ],
       "manager": "Saady"
@@ -417,7 +417,7 @@
           "first_name": "Ezri",
           "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 534,
@@ -429,7 +429,7 @@
           "first_name": "Trai",
           "second_name": "Hume",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 330,
@@ -453,7 +453,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         },
         {
           "element": 480,
@@ -465,7 +465,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 0
+          "points": 8
         },
         {
           "element": 426,
@@ -477,7 +477,7 @@
           "first_name": "Bruno",
           "second_name": "Borges Fernandes",
           "element_type": 3,
-          "points": 0
+          "points": 10
         },
         {
           "element": 15,
@@ -489,7 +489,7 @@
           "first_name": "Martin",
           "second_name": "Ødegaard",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 165,
@@ -501,7 +501,7 @@
           "first_name": "João Pedro",
           "second_name": "Junqueira de Jesus",
           "element_type": 4,
-          "points": 0
+          "points": 5
         },
         {
           "element": 106,
@@ -513,7 +513,7 @@
           "first_name": "Igor Thiago",
           "second_name": "Nascimento Rodrigues",
           "element_type": 4,
-          "points": 0
+          "points": 15
         },
         {
           "element": 411,
@@ -573,7 +573,7 @@
           "first_name": "Milan",
           "second_name": "van Ewijk",
           "element_type": 2,
-          "points": 0
+          "points": 6
         }
       ],
       "manager": "Nasser"
@@ -645,7 +645,7 @@
           "first_name": "Martin",
           "second_name": "Ødegaard",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 480,
@@ -657,7 +657,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 0
+          "points": 8
         },
         {
           "element": 366,
@@ -669,7 +669,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 0
+          "points": 16
         },
         {
           "element": 124,
@@ -693,7 +693,7 @@
           "first_name": "João Pedro",
           "second_name": "Junqueira de Jesus",
           "element_type": 4,
-          "points": 0
+          "points": 5
         },
         {
           "element": 411,
@@ -741,7 +741,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 305,
@@ -791,7 +791,7 @@
           "first_name": "David",
           "second_name": "Raya Martín",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 115,
@@ -827,7 +827,7 @@
           "first_name": "Kristoffer",
           "second_name": "Ajer",
           "element_type": 2,
-          "points": 0
+          "points": 2
         },
         {
           "element": 154,
@@ -839,7 +839,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 15,
@@ -851,7 +851,7 @@
           "first_name": "Martin",
           "second_name": "Ødegaard",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 95,
@@ -863,7 +863,7 @@
           "first_name": "Dango",
           "second_name": "Ouattara",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 453,
@@ -875,7 +875,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         },
         {
           "element": 26,
@@ -887,7 +887,7 @@
           "first_name": "Kai",
           "second_name": "Havertz",
           "element_type": 4,
-          "points": 0
+          "points": 5
         },
         {
           "element": 346,
@@ -947,7 +947,7 @@
           "first_name": "Jeremy",
           "second_name": "Jacquet",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 534,
@@ -959,7 +959,7 @@
           "first_name": "Trai",
           "second_name": "Hume",
           "element_type": 2,
-          "points": 0
+          "points": 1
         }
       ],
       "manager": "Hussein"
@@ -995,7 +995,7 @@
           "first_name": "Trai",
           "second_name": "Hume",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 60,
@@ -1055,7 +1055,7 @@
           "first_name": "Christos",
           "second_name": "Tzolis",
           "element_type": 3,
-          "points": 0
+          "points": 10
         },
         {
           "element": 70,
@@ -1067,7 +1067,7 @@
           "first_name": "Justin",
           "second_name": "Kluivert",
           "element_type": 3,
-          "points": 0
+          "points": 14
         },
         {
           "element": 40,
@@ -1079,7 +1079,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 17
         },
         {
           "element": 106,
@@ -1091,7 +1091,7 @@
           "first_name": "Igor Thiago",
           "second_name": "Nascimento Rodrigues",
           "element_type": 4,
-          "points": 0
+          "points": 15
         },
         {
           "element": 411,
@@ -1127,7 +1127,7 @@
           "first_name": "Dango",
           "second_name": "Ouattara",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 346,
@@ -1177,7 +1177,7 @@
           "first_name": "David",
           "second_name": "Raya Martín",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 115,
@@ -1213,7 +1213,7 @@
           "first_name": "Michael",
           "second_name": "Kayode",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 426,
@@ -1225,7 +1225,7 @@
           "first_name": "Bruno",
           "second_name": "Borges Fernandes",
           "element_type": 3,
-          "points": 0
+          "points": 10
         },
         {
           "element": 40,
@@ -1237,7 +1237,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 17
         },
         {
           "element": 154,
@@ -1249,7 +1249,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 366,
@@ -1261,7 +1261,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 0
+          "points": 16
         },
         {
           "element": 15,
@@ -1273,7 +1273,7 @@
           "first_name": "Martin",
           "second_name": "Ødegaard",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 106,
@@ -1285,7 +1285,7 @@
           "first_name": "Igor Thiago",
           "second_name": "Nascimento Rodrigues",
           "element_type": 4,
-          "points": 0
+          "points": 15
         },
         {
           "element": 165,
@@ -1297,7 +1297,7 @@
           "first_name": "João Pedro",
           "second_name": "Junqueira de Jesus",
           "element_type": 4,
-          "points": 0
+          "points": 5
         },
         {
           "element": 497,
@@ -1345,7 +1345,7 @@
           "first_name": "Trai",
           "second_name": "Hume",
           "element_type": 2,
-          "points": 0
+          "points": 1
         }
       ],
       "manager": "Omar"
@@ -1369,7 +1369,7 @@
           "first_name": "David",
           "second_name": "Raya Martín",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 332,
@@ -1405,7 +1405,7 @@
           "first_name": "Michael",
           "second_name": "Kayode",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 453,
@@ -1417,7 +1417,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         },
         {
           "element": 40,
@@ -1429,7 +1429,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 17
         },
         {
           "element": 15,
@@ -1441,7 +1441,7 @@
           "first_name": "Martin",
           "second_name": "Ødegaard",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 427,
@@ -1453,7 +1453,7 @@
           "first_name": "Bryan",
           "second_name": "Mbeumo",
           "element_type": 3,
-          "points": 0
+          "points": 5
         },
         {
           "element": 165,
@@ -1465,7 +1465,7 @@
           "first_name": "João Pedro",
           "second_name": "Junqueira de Jesus",
           "element_type": 4,
-          "points": 0
+          "points": 5
         },
         {
           "element": 411,
@@ -1489,7 +1489,7 @@
           "first_name": "Igor Thiago",
           "second_name": "Nascimento Rodrigues",
           "element_type": 4,
-          "points": 0
+          "points": 15
         },
         {
           "element": 497,
@@ -1525,7 +1525,7 @@
           "first_name": "Trai",
           "second_name": "Hume",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 305,
@@ -1611,7 +1611,7 @@
           "first_name": "Dango",
           "second_name": "Ouattara",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 156,
@@ -1623,7 +1623,7 @@
           "first_name": "Pedro",
           "second_name": "Lomba Neto",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 426,
@@ -1635,7 +1635,7 @@
           "first_name": "Bruno",
           "second_name": "Borges Fernandes",
           "element_type": 3,
-          "points": 0
+          "points": 10
         },
         {
           "element": 52,
@@ -1647,7 +1647,7 @@
           "first_name": "Alysson Edward Franco",
           "second_name": "da Rocha dos Santos",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 106,
@@ -1659,7 +1659,7 @@
           "first_name": "Igor Thiago",
           "second_name": "Nascimento Rodrigues",
           "element_type": 4,
-          "points": 0
+          "points": 15
         },
         {
           "element": 411,
@@ -1683,7 +1683,7 @@
           "first_name": "João Pedro",
           "second_name": "Junqueira de Jesus",
           "element_type": 4,
-          "points": 0
+          "points": 5
         },
         {
           "element": 109,
@@ -1731,7 +1731,7 @@
           "first_name": "Trai",
           "second_name": "Hume",
           "element_type": 2,
-          "points": 0
+          "points": 1
         }
       ],
       "manager": "M.Yasser"
@@ -1803,7 +1803,7 @@
           "first_name": "Dango",
           "second_name": "Ouattara",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 453,
@@ -1815,7 +1815,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         },
         {
           "element": 40,
@@ -1827,7 +1827,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 17
         },
         {
           "element": 427,
@@ -1839,7 +1839,7 @@
           "first_name": "Bryan",
           "second_name": "Mbeumo",
           "element_type": 3,
-          "points": 0
+          "points": 5
         },
         {
           "element": 165,
@@ -1851,7 +1851,7 @@
           "first_name": "João Pedro",
           "second_name": "Junqueira de Jesus",
           "element_type": 4,
-          "points": 0
+          "points": 5
         },
         {
           "element": 411,
@@ -1875,7 +1875,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 82,
@@ -1887,7 +1887,7 @@
           "first_name": "Caoimhín",
           "second_name": "Kelleher",
           "element_type": 1,
-          "points": 0
+          "points": 3
         },
         {
           "element": 68,
@@ -1899,7 +1899,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 31,
@@ -1911,7 +1911,7 @@
           "first_name": "Ezri",
           "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 87,
@@ -1923,7 +1923,7 @@
           "first_name": "Kristoffer",
           "second_name": "Ajer",
           "element_type": 2,
-          "points": 0
+          "points": 2
         }
       ],
       "manager": "Abolmagd"
@@ -1985,7 +1985,7 @@
           "first_name": "António João",
           "second_name": "Pereira de Albuquerque Tavares da Silva",
           "element_type": 2,
-          "points": 0
+          "points": 9
         },
         {
           "element": 31,
@@ -1997,7 +1997,7 @@
           "first_name": "Ezri",
           "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 87,
@@ -2009,7 +2009,7 @@
           "first_name": "Kristoffer",
           "second_name": "Ajer",
           "element_type": 2,
-          "points": 0
+          "points": 2
         },
         {
           "element": 40,
@@ -2021,7 +2021,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 17
         },
         {
           "element": 154,
@@ -2033,7 +2033,7 @@
           "first_name": "Cole",
           "second_name": "Palmer",
           "element_type": 3,
-          "points": 0
+          "points": 3
         },
         {
           "element": 95,
@@ -2045,7 +2045,7 @@
           "first_name": "Dango",
           "second_name": "Ouattara",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 166,
@@ -2057,7 +2057,7 @@
           "first_name": "Nicolas",
           "second_name": "Jackson",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -2093,7 +2093,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 127,
@@ -2117,7 +2117,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 0
+          "points": 16
         }
       ],
       "manager": "Amgad"
@@ -2177,7 +2177,7 @@
           "first_name": "Kristoffer",
           "second_name": "Ajer",
           "element_type": 2,
-          "points": 0
+          "points": 2
         },
         {
           "element": 391,
@@ -2201,7 +2201,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         },
         {
           "element": 40,
@@ -2213,7 +2213,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 17
         },
         {
           "element": 95,
@@ -2225,7 +2225,7 @@
           "first_name": "Dango",
           "second_name": "Ouattara",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 165,
@@ -2237,7 +2237,7 @@
           "first_name": "João Pedro",
           "second_name": "Junqueira de Jesus",
           "element_type": 4,
-          "points": 0
+          "points": 5
         },
         {
           "element": 346,
@@ -2285,7 +2285,7 @@
           "first_name": "António João",
           "second_name": "Pereira de Albuquerque Tavares da Silva",
           "element_type": 2,
-          "points": 0
+          "points": 9
         },
         {
           "element": 366,
@@ -2297,7 +2297,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 0
+          "points": 16
         },
         {
           "element": 124,
@@ -2347,7 +2347,7 @@
           "first_name": "Lewis",
           "second_name": "Hall",
           "element_type": 2,
-          "points": 0
+          "points": 3
         },
         {
           "element": 8,
@@ -2383,7 +2383,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         },
         {
           "element": 426,
@@ -2395,7 +2395,7 @@
           "first_name": "Bruno",
           "second_name": "Borges Fernandes",
           "element_type": 3,
-          "points": 0
+          "points": 10
         },
         {
           "element": 40,
@@ -2407,7 +2407,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 17
         },
         {
           "element": 95,
@@ -2419,7 +2419,7 @@
           "first_name": "Dango",
           "second_name": "Ouattara",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 634,
@@ -2431,7 +2431,7 @@
           "first_name": "Matias",
           "second_name": "Fernandez-Pardo",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 411,
@@ -2455,7 +2455,7 @@
           "first_name": "Igor Thiago",
           "second_name": "Nascimento Rodrigues",
           "element_type": 4,
-          "points": 0
+          "points": 15
         },
         {
           "element": 111,
@@ -2479,7 +2479,7 @@
           "first_name": "Christos",
           "second_name": "Tzolis",
           "element_type": 3,
-          "points": 0
+          "points": 10
         },
         {
           "element": 277,
@@ -2527,7 +2527,7 @@
           "first_name": "Đorđe",
           "second_name": "Petrović",
           "element_type": 1,
-          "points": 0
+          "points": 6
         },
         {
           "element": 8,
@@ -2551,7 +2551,7 @@
           "first_name": "Michael",
           "second_name": "Kayode",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 391,
@@ -2575,7 +2575,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 17
         },
         {
           "element": 124,
@@ -2599,7 +2599,7 @@
           "first_name": "Martin",
           "second_name": "Ødegaard",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 453,
@@ -2611,7 +2611,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         },
         {
           "element": 79,
@@ -2623,7 +2623,7 @@
           "first_name": "Francisco Evanilson",
           "second_name": "de Lima Barbosa",
           "element_type": 4,
-          "points": 0
+          "points": 2
         },
         {
           "element": 106,
@@ -2635,7 +2635,7 @@
           "first_name": "Igor Thiago",
           "second_name": "Nascimento Rodrigues",
           "element_type": 4,
-          "points": 0
+          "points": 15
         },
         {
           "element": 411,
@@ -2659,7 +2659,7 @@
           "first_name": "Caoimhín",
           "second_name": "Kelleher",
           "element_type": 1,
-          "points": 0
+          "points": 3
         },
         {
           "element": 115,
@@ -2683,7 +2683,7 @@
           "first_name": "Florian",
           "second_name": "Wirtz",
           "element_type": 3,
-          "points": 0
+          "points": 16
         },
         {
           "element": 534,
@@ -2695,7 +2695,7 @@
           "first_name": "Trai",
           "second_name": "Hume",
           "element_type": 2,
-          "points": 0
+          "points": 1
         }
       ],
       "manager": "Shika"
@@ -2769,7 +2769,7 @@
           "first_name": "Martin",
           "second_name": "Ødegaard",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 453,
@@ -2781,7 +2781,7 @@
           "first_name": "Harvey",
           "second_name": "Barnes",
           "element_type": 3,
-          "points": 0
+          "points": 15
         },
         {
           "element": 40,
@@ -2793,7 +2793,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 17
         },
         {
           "element": 124,
@@ -2829,7 +2829,7 @@
           "first_name": "Igor Thiago",
           "second_name": "Nascimento Rodrigues",
           "element_type": 4,
-          "points": 0
+          "points": 15
         },
         {
           "element": 411,
@@ -2853,7 +2853,7 @@
           "first_name": "Emiliano",
           "second_name": "Martínez Romero",
           "element_type": 1,
-          "points": 0
+          "points": 6
         },
         {
           "element": 68,
@@ -2865,7 +2865,7 @@
           "first_name": "Marcus",
           "second_name": "Tavernier",
           "element_type": 3,
-          "points": 0
+          "points": 1
         },
         {
           "element": 112,
@@ -2889,7 +2889,7 @@
           "first_name": "Trai",
           "second_name": "Hume",
           "element_type": 2,
-          "points": 0
+          "points": 1
         }
       ],
       "manager": "Ali"
@@ -2913,7 +2913,7 @@
           "first_name": "David",
           "second_name": "Raya Martín",
           "element_type": 1,
-          "points": 0
+          "points": 2
         },
         {
           "element": 390,
@@ -2961,7 +2961,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 0
+          "points": 17
         },
         {
           "element": 53,
@@ -2973,7 +2973,7 @@
           "first_name": "Johan",
           "second_name": "Manzambi",
           "element_type": 3,
-          "points": 0
+          "points": 4
         },
         {
           "element": 124,
@@ -3021,7 +3021,7 @@
           "first_name": "Kai",
           "second_name": "Havertz",
           "element_type": 4,
-          "points": 0
+          "points": 5
         },
         {
           "element": 165,
@@ -3033,7 +3033,7 @@
           "first_name": "João Pedro",
           "second_name": "Junqueira de Jesus",
           "element_type": 4,
-          "points": 0
+          "points": 5
         },
         {
           "element": 28,
@@ -3045,7 +3045,7 @@
           "first_name": "Emiliano",
           "second_name": "Martínez Romero",
           "element_type": 1,
-          "points": 0
+          "points": 6
         },
         {
           "element": 94,
@@ -3057,7 +3057,7 @@
           "first_name": "Kevin",
           "second_name": "Schade",
           "element_type": 3,
-          "points": 0
+          "points": 5
         },
         {
           "element": 112,
@@ -3081,7 +3081,7 @@
           "first_name": "Tyrone",
           "second_name": "Mings",
           "element_type": 2,
-          "points": 0
+          "points": -4
         }
       ],
       "manager": "Magdy"
