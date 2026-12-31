@@ -3,8 +3,8 @@
     "43949": {
       "entry_id": 43949,
       "gw": 18,
-      "points": 66,
-      "net_points": 66,
+      "points": 67,
+      "net_points": 67,
       "transfer_cost": 0,
       "bank": 8,
       "value": 1004,
@@ -389,8 +389,8 @@
     "1102089": {
       "entry_id": 1102089,
       "gw": 18,
-      "points": 89,
-      "net_points": 85,
+      "points": 84,
+      "net_points": 80,
       "transfer_cost": 4,
       "bank": 5,
       "value": 1004,
@@ -477,7 +477,7 @@
           "first_name": "Bruno",
           "second_name": "Borges Fernandes",
           "element_type": 3,
-          "points": 10
+          "points": 8
         },
         {
           "element": 15,
@@ -581,8 +581,8 @@
     "4696525": {
       "entry_id": 4696525,
       "gw": 18,
-      "points": 54,
-      "net_points": 54,
+      "points": 55,
+      "net_points": 55,
       "transfer_cost": 0,
       "bank": 4,
       "value": 1013,
@@ -600,14 +600,14 @@
           "points": 2
         },
         {
-          "element": 8,
+          "element": 60,
           "position": 2,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Calafiori",
-          "first_name": "Riccardo",
-          "second_name": "Calafiori",
+          "player": "Hill",
+          "first_name": "James",
+          "second_name": "Hill",
           "element_type": 2,
           "points": 0
         },
@@ -624,14 +624,14 @@
           "points": 2
         },
         {
-          "element": 60,
+          "element": 305,
           "position": 4,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Hill",
-          "first_name": "James",
-          "second_name": "Hill",
+          "player": "Davis",
+          "first_name": "Leif",
+          "second_name": "Davis",
           "element_type": 2,
           "points": 0
         },
@@ -744,14 +744,14 @@
           "points": 1
         },
         {
-          "element": 305,
+          "element": 8,
           "position": 14,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Davis",
-          "first_name": "Leif",
-          "second_name": "Davis",
+          "player": "Calafiori",
+          "first_name": "Riccardo",
+          "second_name": "Calafiori",
           "element_type": 2,
           "points": 0
         },
@@ -967,8 +967,8 @@
     "3915093": {
       "entry_id": 3915093,
       "gw": 18,
-      "points": 89,
-      "net_points": 89,
+      "points": 88,
+      "net_points": 88,
       "transfer_cost": 0,
       "bank": 7,
       "value": 1010,
@@ -986,20 +986,8 @@
           "points": 2
         },
         {
-          "element": 534,
-          "position": 2,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Hume",
-          "first_name": "Trai",
-          "second_name": "Hume",
-          "element_type": 2,
-          "points": 1
-        },
-        {
           "element": 60,
-          "position": 3,
+          "position": 2,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1010,20 +998,20 @@
           "points": 0
         },
         {
-          "element": 8,
-          "position": 4,
+          "element": 534,
+          "position": 3,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Calafiori",
-          "first_name": "Riccardo",
-          "second_name": "Calafiori",
+          "player": "Hume",
+          "first_name": "Trai",
+          "second_name": "Hume",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 115,
-          "position": 5,
+          "position": 4,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1034,8 +1022,44 @@
           "points": 2
         },
         {
-          "element": 124,
+          "element": 95,
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "O.Dango",
+          "first_name": "Dango",
+          "second_name": "Ouattara",
+          "element_type": 3,
+          "points": 1
+        },
+        {
+          "element": 40,
           "position": 6,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Rogers",
+          "first_name": "Morgan",
+          "second_name": "Rogers",
+          "element_type": 3,
+          "points": 16
+        },
+        {
+          "element": 70,
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Kluivert",
+          "first_name": "Justin",
+          "second_name": "Kluivert",
+          "element_type": 3,
+          "points": 14
+        },
+        {
+          "element": 124,
+          "position": 8,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1047,7 +1071,7 @@
         },
         {
           "element": 557,
-          "position": 7,
+          "position": 9,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1058,44 +1082,8 @@
           "points": 10
         },
         {
-          "element": 70,
-          "position": 8,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Kluivert",
-          "first_name": "Justin",
-          "second_name": "Kluivert",
-          "element_type": 3,
-          "points": 14
-        },
-        {
-          "element": 40,
-          "position": 9,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Rogers",
-          "first_name": "Morgan",
-          "second_name": "Rogers",
-          "element_type": 3,
-          "points": 16
-        },
-        {
-          "element": 106,
-          "position": 10,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": true,
-          "player": "Thiago",
-          "first_name": "Igor Thiago",
-          "second_name": "Nascimento Rodrigues",
-          "element_type": 4,
-          "points": 15
-        },
-        {
           "element": 411,
-          "position": 11,
+          "position": 10,
           "multiplier": 2,
           "is_captain": true,
           "is_vice_captain": false,
@@ -1104,6 +1092,18 @@
           "second_name": "Haaland",
           "element_type": 4,
           "points": 2
+        },
+        {
+          "element": 106,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": true,
+          "player": "Thiago",
+          "first_name": "Igor Thiago",
+          "second_name": "Nascimento Rodrigues",
+          "element_type": 4,
+          "points": 15
         },
         {
           "element": 385,
@@ -1118,16 +1118,16 @@
           "points": 6
         },
         {
-          "element": 95,
+          "element": 8,
           "position": 13,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "O.Dango",
-          "first_name": "Dango",
-          "second_name": "Ouattara",
-          "element_type": 3,
-          "points": 1
+          "player": "Calafiori",
+          "first_name": "Riccardo",
+          "second_name": "Calafiori",
+          "element_type": 2,
+          "points": 0
         },
         {
           "element": 346,
@@ -1161,8 +1161,8 @@
     "4638841": {
       "entry_id": 4638841,
       "gw": 18,
-      "points": 90,
-      "net_points": 90,
+      "points": 87,
+      "net_points": 87,
       "transfer_cost": 0,
       "bank": 13,
       "value": 1003,
@@ -1225,7 +1225,7 @@
           "first_name": "Bruno",
           "second_name": "Borges Fernandes",
           "element_type": 3,
-          "points": 10
+          "points": 8
         },
         {
           "element": 40,
@@ -1353,8 +1353,8 @@
     "4648250": {
       "entry_id": 4648250,
       "gw": 18,
-      "points": 110,
-      "net_points": 110,
+      "points": 109,
+      "net_points": 109,
       "transfer_cost": 0,
       "bank": 8,
       "value": 996,
@@ -1547,8 +1547,8 @@
     "92255": {
       "entry_id": 92255,
       "gw": 18,
-      "points": 41,
-      "net_points": 41,
+      "points": 46,
+      "net_points": 46,
       "transfer_cost": 0,
       "bank": 10,
       "value": 1020,
@@ -1566,32 +1566,8 @@
           "points": 0
         },
         {
-          "element": 8,
-          "position": 2,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Calafiori",
-          "first_name": "Riccardo",
-          "second_name": "Calafiori",
-          "element_type": 2,
-          "points": 0
-        },
-        {
-          "element": 64,
-          "position": 3,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Smith",
-          "first_name": "Adam",
-          "second_name": "Smith",
-          "element_type": 2,
-          "points": 0
-        },
-        {
           "element": 115,
-          "position": 4,
+          "position": 2,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1602,8 +1578,44 @@
           "points": 2
         },
         {
-          "element": 95,
+          "element": 330,
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Bogle",
+          "first_name": "Jayden",
+          "second_name": "Bogle",
+          "element_type": 2,
+          "points": 6
+        },
+        {
+          "element": 534,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Hume",
+          "first_name": "Trai",
+          "second_name": "Hume",
+          "element_type": 2,
+          "points": 1
+        },
+        {
+          "element": 52,
           "position": 5,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Alysson",
+          "first_name": "Alysson Edward Franco",
+          "second_name": "da Rocha dos Santos",
+          "element_type": 3,
+          "points": 1
+        },
+        {
+          "element": 95,
+          "position": 6,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": true,
@@ -1615,7 +1627,7 @@
         },
         {
           "element": 156,
-          "position": 6,
+          "position": 7,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1627,7 +1639,7 @@
         },
         {
           "element": 426,
-          "position": 7,
+          "position": 8,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1635,35 +1647,11 @@
           "first_name": "Bruno",
           "second_name": "Borges Fernandes",
           "element_type": 3,
-          "points": 10
-        },
-        {
-          "element": 52,
-          "position": 8,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Alysson",
-          "first_name": "Alysson Edward Franco",
-          "second_name": "da Rocha dos Santos",
-          "element_type": 3,
-          "points": 1
-        },
-        {
-          "element": 106,
-          "position": 9,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Thiago",
-          "first_name": "Igor Thiago",
-          "second_name": "Nascimento Rodrigues",
-          "element_type": 4,
-          "points": 15
+          "points": 8
         },
         {
           "element": 411,
-          "position": 10,
+          "position": 9,
           "multiplier": 2,
           "is_captain": true,
           "is_vice_captain": false,
@@ -1675,7 +1663,7 @@
         },
         {
           "element": 165,
-          "position": 11,
+          "position": 10,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1684,6 +1672,18 @@
           "second_name": "Junqueira de Jesus",
           "element_type": 4,
           "points": 5
+        },
+        {
+          "element": 106,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Thiago",
+          "first_name": "Igor Thiago",
+          "second_name": "Nascimento Rodrigues",
+          "element_type": 4,
+          "points": 15
         },
         {
           "element": 109,
@@ -1710,28 +1710,28 @@
           "points": 3
         },
         {
-          "element": 330,
+          "element": 8,
           "position": 14,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Bogle",
-          "first_name": "Jayden",
-          "second_name": "Bogle",
+          "player": "Calafiori",
+          "first_name": "Riccardo",
+          "second_name": "Calafiori",
           "element_type": 2,
-          "points": 6
+          "points": 0
         },
         {
-          "element": 534,
+          "element": 64,
           "position": 15,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Hume",
-          "first_name": "Trai",
-          "second_name": "Hume",
+          "player": "Smith",
+          "first_name": "Adam",
+          "second_name": "Smith",
           "element_type": 2,
-          "points": 1
+          "points": 0
         }
       ],
       "manager": "M.Yasser"
@@ -1739,8 +1739,8 @@
     "1421188": {
       "entry_id": 1421188,
       "gw": 18,
-      "points": 64,
-      "net_points": 64,
+      "points": 63,
+      "net_points": 63,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1018,
@@ -1758,32 +1758,20 @@
           "points": 0
         },
         {
-          "element": 115,
+          "element": 31,
           "position": 2,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "De Cuyper",
-          "first_name": "Maxim",
-          "second_name": "De Cuyper",
+          "player": "Konsa",
+          "first_name": "Ezri",
+          "second_name": "Konsa Ngoyo",
           "element_type": 2,
-          "points": 2
-        },
-        {
-          "element": 8,
-          "position": 3,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Calafiori",
-          "first_name": "Riccardo",
-          "second_name": "Calafiori",
-          "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 334,
-          "position": 4,
+          "position": 3,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -1794,16 +1782,28 @@
           "points": 6
         },
         {
-          "element": 95,
+          "element": 115,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "De Cuyper",
+          "first_name": "Maxim",
+          "second_name": "De Cuyper",
+          "element_type": 2,
+          "points": 2
+        },
+        {
+          "element": 427,
           "position": 5,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "O.Dango",
-          "first_name": "Dango",
-          "second_name": "Ouattara",
+          "player": "Mbeumo",
+          "first_name": "Bryan",
+          "second_name": "Mbeumo",
           "element_type": 3,
-          "points": 1
+          "points": 5
         },
         {
           "element": 453,
@@ -1830,32 +1830,20 @@
           "points": 16
         },
         {
-          "element": 427,
+          "element": 95,
           "position": 8,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Mbeumo",
-          "first_name": "Bryan",
-          "second_name": "Mbeumo",
+          "player": "O.Dango",
+          "first_name": "Dango",
+          "second_name": "Ouattara",
           "element_type": 3,
-          "points": 5
-        },
-        {
-          "element": 165,
-          "position": 9,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "João Pedro",
-          "first_name": "João Pedro",
-          "second_name": "Junqueira de Jesus",
-          "element_type": 4,
-          "points": 5
+          "points": 1
         },
         {
           "element": 411,
-          "position": 10,
+          "position": 9,
           "multiplier": 2,
           "is_captain": true,
           "is_vice_captain": false,
@@ -1864,6 +1852,18 @@
           "second_name": "Haaland",
           "element_type": 4,
           "points": 2
+        },
+        {
+          "element": 165,
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "João Pedro",
+          "first_name": "João Pedro",
+          "second_name": "Junqueira de Jesus",
+          "element_type": 4,
+          "points": 5
         },
         {
           "element": 166,
@@ -1902,16 +1902,16 @@
           "points": 1
         },
         {
-          "element": 31,
+          "element": 8,
           "position": 14,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Konsa",
-          "first_name": "Ezri",
-          "second_name": "Konsa Ngoyo",
+          "player": "Calafiori",
+          "first_name": "Riccardo",
+          "second_name": "Calafiori",
           "element_type": 2,
-          "points": 1
+          "points": 0
         },
         {
           "element": 87,
@@ -1933,8 +1933,8 @@
     "749755": {
       "entry_id": 749755,
       "gw": 18,
-      "points": 53,
-      "net_points": 53,
+      "points": 52,
+      "net_points": 52,
       "transfer_cost": 0,
       "bank": 14,
       "value": 1037,
@@ -2125,8 +2125,8 @@
     "778545": {
       "entry_id": 778545,
       "gw": 18,
-      "points": 63,
-      "net_points": 63,
+      "points": 71,
+      "net_points": 71,
       "transfer_cost": 0,
       "bank": 8,
       "value": 1024,
@@ -2144,8 +2144,20 @@
           "points": 2
         },
         {
-          "element": 330,
+          "element": 566,
           "position": 2,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Silva",
+          "first_name": "António João",
+          "second_name": "Pereira de Albuquerque Tavares da Silva",
+          "element_type": 2,
+          "points": 9
+        },
+        {
+          "element": 330,
+          "position": 3,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -2154,18 +2166,6 @@
           "second_name": "Bogle",
           "element_type": 2,
           "points": 6
-        },
-        {
-          "element": 115,
-          "position": 3,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "De Cuyper",
-          "first_name": "Maxim",
-          "second_name": "De Cuyper",
-          "element_type": 2,
-          "points": 2
         },
         {
           "element": 87,
@@ -2180,16 +2180,16 @@
           "points": 2
         },
         {
-          "element": 391,
+          "element": 115,
           "position": 5,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Gvardiol",
-          "first_name": "Joško",
-          "second_name": "Gvardiol",
+          "player": "De Cuyper",
+          "first_name": "Maxim",
+          "second_name": "De Cuyper",
           "element_type": 2,
-          "points": 0
+          "points": 2
         },
         {
           "element": 453,
@@ -2228,20 +2228,8 @@
           "points": 1
         },
         {
-          "element": 165,
-          "position": 9,
-          "multiplier": 2,
-          "is_captain": true,
-          "is_vice_captain": false,
-          "player": "João Pedro",
-          "first_name": "João Pedro",
-          "second_name": "Junqueira de Jesus",
-          "element_type": 4,
-          "points": 5
-        },
-        {
           "element": 346,
-          "position": 10,
+          "position": 9,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -2253,7 +2241,7 @@
         },
         {
           "element": 411,
-          "position": 11,
+          "position": 10,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -2262,6 +2250,18 @@
           "second_name": "Haaland",
           "element_type": 4,
           "points": 2
+        },
+        {
+          "element": 165,
+          "position": 11,
+          "multiplier": 2,
+          "is_captain": true,
+          "is_vice_captain": false,
+          "player": "João Pedro",
+          "first_name": "João Pedro",
+          "second_name": "Junqueira de Jesus",
+          "element_type": 4,
+          "points": 5
         },
         {
           "element": 496,
@@ -2276,16 +2276,16 @@
           "points": 3
         },
         {
-          "element": 566,
+          "element": 391,
           "position": 13,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Silva",
-          "first_name": "António João",
-          "second_name": "Pereira de Albuquerque Tavares da Silva",
+          "player": "Gvardiol",
+          "first_name": "Joško",
+          "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 9
+          "points": 0
         },
         {
           "element": 366,
@@ -2319,8 +2319,8 @@
     "1697319": {
       "entry_id": 1697319,
       "gw": 18,
-      "points": 67,
-      "net_points": 67,
+      "points": 65,
+      "net_points": 65,
       "transfer_cost": 0,
       "bank": 33,
       "value": 1025,
@@ -2338,8 +2338,20 @@
           "points": 0
         },
         {
-          "element": 449,
+          "element": 277,
           "position": 2,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Egan",
+          "first_name": "John",
+          "second_name": "Egan",
+          "element_type": 2,
+          "points": 1
+        },
+        {
+          "element": 449,
+          "position": 3,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -2350,32 +2362,44 @@
           "points": 3
         },
         {
-          "element": 8,
-          "position": 3,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Calafiori",
-          "first_name": "Riccardo",
-          "second_name": "Calafiori",
-          "element_type": 2,
-          "points": 0
-        },
-        {
-          "element": 391,
+          "element": 305,
           "position": 4,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Gvardiol",
-          "first_name": "Joško",
-          "second_name": "Gvardiol",
+          "player": "Davis",
+          "first_name": "Leif",
+          "second_name": "Davis",
           "element_type": 2,
           "points": 0
         },
         {
-          "element": 453,
+          "element": 95,
           "position": 5,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": true,
+          "player": "O.Dango",
+          "first_name": "Dango",
+          "second_name": "Ouattara",
+          "element_type": 3,
+          "points": 1
+        },
+        {
+          "element": 40,
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Rogers",
+          "first_name": "Morgan",
+          "second_name": "Rogers",
+          "element_type": 3,
+          "points": 16
+        },
+        {
+          "element": 453,
+          "position": 7,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -2387,7 +2411,7 @@
         },
         {
           "element": 426,
-          "position": 6,
+          "position": 8,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -2395,53 +2419,29 @@
           "first_name": "Bruno",
           "second_name": "Borges Fernandes",
           "element_type": 3,
-          "points": 10
-        },
-        {
-          "element": 40,
-          "position": 7,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Rogers",
-          "first_name": "Morgan",
-          "second_name": "Rogers",
-          "element_type": 3,
-          "points": 16
-        },
-        {
-          "element": 95,
-          "position": 8,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": true,
-          "player": "O.Dango",
-          "first_name": "Dango",
-          "second_name": "Ouattara",
-          "element_type": 3,
-          "points": 1
-        },
-        {
-          "element": 634,
-          "position": 9,
-          "multiplier": 2,
-          "is_captain": true,
-          "is_vice_captain": false,
-          "player": "Fernandez-Pardo",
-          "first_name": "Matias",
-          "second_name": "Fernandez-Pardo",
-          "element_type": 4,
-          "points": 2
+          "points": 8
         },
         {
           "element": 411,
-          "position": 10,
+          "position": 9,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
           "player": "Haaland",
           "first_name": "Erling",
           "second_name": "Haaland",
+          "element_type": 4,
+          "points": 2
+        },
+        {
+          "element": 634,
+          "position": 10,
+          "multiplier": 2,
+          "is_captain": true,
+          "is_vice_captain": false,
+          "player": "Fernandez-Pardo",
+          "first_name": "Matias",
+          "second_name": "Fernandez-Pardo",
           "element_type": 4,
           "points": 2
         },
@@ -2482,26 +2482,26 @@
           "points": 10
         },
         {
-          "element": 277,
+          "element": 391,
           "position": 14,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Egan",
-          "first_name": "John",
-          "second_name": "Egan",
+          "player": "Gvardiol",
+          "first_name": "Joško",
+          "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 1
+          "points": 0
         },
         {
-          "element": 305,
+          "element": 8,
           "position": 15,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Davis",
-          "first_name": "Leif",
-          "second_name": "Davis",
+          "player": "Calafiori",
+          "first_name": "Riccardo",
+          "second_name": "Calafiori",
           "element_type": 2,
           "points": 0
         }
@@ -2511,8 +2511,8 @@
     "9822516": {
       "entry_id": 9822516,
       "gw": 18,
-      "points": 82,
-      "net_points": 78,
+      "points": 84,
+      "net_points": 80,
       "transfer_cost": 4,
       "bank": 6,
       "value": 1022,
@@ -2530,16 +2530,16 @@
           "points": 6
         },
         {
-          "element": 8,
+          "element": 115,
           "position": 2,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Calafiori",
-          "first_name": "Riccardo",
-          "second_name": "Calafiori",
+          "player": "De Cuyper",
+          "first_name": "Maxim",
+          "second_name": "De Cuyper",
           "element_type": 2,
-          "points": 0
+          "points": 2
         },
         {
           "element": 88,
@@ -2554,16 +2554,16 @@
           "points": 1
         },
         {
-          "element": 391,
+          "element": 534,
           "position": 4,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Gvardiol",
-          "first_name": "Joško",
-          "second_name": "Gvardiol",
+          "player": "Hume",
+          "first_name": "Trai",
+          "second_name": "Hume",
           "element_type": 2,
-          "points": 0
+          "points": 1
         },
         {
           "element": 40,
@@ -2662,16 +2662,16 @@
           "points": 3
         },
         {
-          "element": 115,
+          "element": 8,
           "position": 13,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "De Cuyper",
-          "first_name": "Maxim",
-          "second_name": "De Cuyper",
+          "player": "Calafiori",
+          "first_name": "Riccardo",
+          "second_name": "Calafiori",
           "element_type": 2,
-          "points": 2
+          "points": 0
         },
         {
           "element": 366,
@@ -2686,16 +2686,16 @@
           "points": 16
         },
         {
-          "element": 534,
+          "element": 391,
           "position": 15,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Hume",
-          "first_name": "Trai",
-          "second_name": "Hume",
+          "player": "Gvardiol",
+          "first_name": "Joško",
+          "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 1
+          "points": 0
         }
       ],
       "manager": "Shika"
@@ -2705,8 +2705,8 @@
     "7999563": {
       "entry_id": 7999563,
       "gw": 18,
-      "points": 72,
-      "net_points": 72,
+      "points": 73,
+      "net_points": 73,
       "transfer_cost": 0,
       "bank": 1,
       "value": 1016,
@@ -2724,8 +2724,20 @@
           "points": 2
         },
         {
-          "element": 115,
+          "element": 112,
           "position": 2,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Van Hecke",
+          "first_name": "Jan Paul",
+          "second_name": "van Hecke",
+          "element_type": 2,
+          "points": 2
+        },
+        {
+          "element": 115,
+          "position": 3,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -2734,18 +2746,6 @@
           "second_name": "De Cuyper",
           "element_type": 2,
           "points": 2
-        },
-        {
-          "element": 391,
-          "position": 3,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Gvardiol",
-          "first_name": "Joško",
-          "second_name": "Gvardiol",
-          "element_type": 2,
-          "points": 0
         },
         {
           "element": 60,
@@ -2772,16 +2772,16 @@
           "points": 4
         },
         {
-          "element": 453,
+          "element": 124,
           "position": 6,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Barnes",
-          "first_name": "Harvey",
-          "second_name": "Barnes",
+          "player": "Groß",
+          "first_name": "Pascal",
+          "second_name": "Groß",
           "element_type": 3,
-          "points": 15
+          "points": 5
         },
         {
           "element": 40,
@@ -2796,32 +2796,20 @@
           "points": 16
         },
         {
-          "element": 124,
+          "element": 453,
           "position": 8,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Groß",
-          "first_name": "Pascal",
-          "second_name": "Groß",
+          "player": "Barnes",
+          "first_name": "Harvey",
+          "second_name": "Barnes",
           "element_type": 3,
-          "points": 5
-        },
-        {
-          "element": 346,
-          "position": 9,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Calvert-Lewin",
-          "first_name": "Dominic",
-          "second_name": "Calvert-Lewin",
-          "element_type": 4,
-          "points": 6
+          "points": 15
         },
         {
           "element": 106,
-          "position": 10,
+          "position": 9,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": true,
@@ -2833,7 +2821,7 @@
         },
         {
           "element": 411,
-          "position": 11,
+          "position": 10,
           "multiplier": 3,
           "is_captain": true,
           "is_vice_captain": false,
@@ -2842,6 +2830,18 @@
           "second_name": "Haaland",
           "element_type": 4,
           "points": 2
+        },
+        {
+          "element": 346,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Calvert-Lewin",
+          "first_name": "Dominic",
+          "second_name": "Calvert-Lewin",
+          "element_type": 4,
+          "points": 6
         },
         {
           "element": 28,
@@ -2868,16 +2868,16 @@
           "points": 1
         },
         {
-          "element": 112,
+          "element": 391,
           "position": 14,
           "multiplier": 0,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Van Hecke",
-          "first_name": "Jan Paul",
-          "second_name": "van Hecke",
+          "player": "Gvardiol",
+          "first_name": "Joško",
+          "second_name": "Gvardiol",
           "element_type": 2,
-          "points": 2
+          "points": 0
         },
         {
           "element": 534,
@@ -2897,8 +2897,8 @@
     "7652885": {
       "entry_id": 7652885,
       "gw": 18,
-      "points": 60,
-      "net_points": 56,
+      "points": 59,
+      "net_points": 55,
       "transfer_cost": 4,
       "bank": 4,
       "value": 1016,
@@ -2916,32 +2916,20 @@
           "points": 2
         },
         {
-          "element": 390,
+          "element": 112,
           "position": 2,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Rúben",
-          "first_name": "Rúben",
-          "second_name": "dos Santos Gato Alves Dias",
+          "player": "Van Hecke",
+          "first_name": "Jan Paul",
+          "second_name": "van Hecke",
           "element_type": 2,
-          "points": 7
-        },
-        {
-          "element": 8,
-          "position": 3,
-          "multiplier": 1,
-          "is_captain": false,
-          "is_vice_captain": false,
-          "player": "Calafiori",
-          "first_name": "Riccardo",
-          "second_name": "Calafiori",
-          "element_type": 2,
-          "points": 0
+          "points": 2
         },
         {
           "element": 115,
-          "position": 4,
+          "position": 3,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -2952,16 +2940,28 @@
           "points": 2
         },
         {
-          "element": 40,
+          "element": 390,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false,
+          "is_vice_captain": false,
+          "player": "Rúben",
+          "first_name": "Rúben",
+          "second_name": "dos Santos Gato Alves Dias",
+          "element_type": 2,
+          "points": 7
+        },
+        {
+          "element": 124,
           "position": 5,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Rogers",
-          "first_name": "Morgan",
-          "second_name": "Rogers",
+          "player": "Groß",
+          "first_name": "Pascal",
+          "second_name": "Groß",
           "element_type": 3,
-          "points": 16
+          "points": 5
         },
         {
           "element": 53,
@@ -2976,16 +2976,16 @@
           "points": 4
         },
         {
-          "element": 124,
+          "element": 40,
           "position": 7,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Groß",
-          "first_name": "Pascal",
-          "second_name": "Groß",
+          "player": "Rogers",
+          "first_name": "Morgan",
+          "second_name": "Rogers",
           "element_type": 3,
-          "points": 5
+          "points": 16
         },
         {
           "element": 515,
@@ -3000,20 +3000,8 @@
           "points": 0
         },
         {
-          "element": 411,
-          "position": 9,
-          "multiplier": 2,
-          "is_captain": true,
-          "is_vice_captain": false,
-          "player": "Haaland",
-          "first_name": "Erling",
-          "second_name": "Haaland",
-          "element_type": 4,
-          "points": 2
-        },
-        {
           "element": 26,
-          "position": 10,
+          "position": 9,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
@@ -3022,6 +3010,18 @@
           "second_name": "Havertz",
           "element_type": 4,
           "points": 5
+        },
+        {
+          "element": 411,
+          "position": 10,
+          "multiplier": 2,
+          "is_captain": true,
+          "is_vice_captain": false,
+          "player": "Haaland",
+          "first_name": "Erling",
+          "second_name": "Haaland",
+          "element_type": 4,
+          "points": 2
         },
         {
           "element": 165,
@@ -3060,16 +3060,16 @@
           "points": 5
         },
         {
-          "element": 112,
+          "element": 8,
           "position": 14,
           "multiplier": 1,
           "is_captain": false,
           "is_vice_captain": false,
-          "player": "Van Hecke",
-          "first_name": "Jan Paul",
-          "second_name": "van Hecke",
+          "player": "Calafiori",
+          "first_name": "Riccardo",
+          "second_name": "Calafiori",
           "element_type": 2,
-          "points": 2
+          "points": 0
         },
         {
           "element": 33,
