@@ -3,8 +3,8 @@
     "43949": {
       "entry_id": 43949,
       "gw": 18,
-      "points": 10,
-      "net_points": 10,
+      "points": 66,
+      "net_points": 66,
       "transfer_cost": 0,
       "bank": 8,
       "value": 1004,
@@ -67,7 +67,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 8
+          "points": 9
         },
         {
           "element": 15,
@@ -195,8 +195,8 @@
     "3492393": {
       "entry_id": 3492393,
       "gw": 18,
-      "points": 15,
-      "net_points": 15,
+      "points": 54,
+      "net_points": 54,
       "transfer_cost": 0,
       "bank": 18,
       "value": 1026,
@@ -389,8 +389,8 @@
     "1102089": {
       "entry_id": 1102089,
       "gw": 18,
-      "points": 10,
-      "net_points": 6,
+      "points": 89,
+      "net_points": 85,
       "transfer_cost": 4,
       "bank": 5,
       "value": 1004,
@@ -465,7 +465,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 8
+          "points": 9
         },
         {
           "element": 426,
@@ -581,8 +581,8 @@
     "4696525": {
       "entry_id": 4696525,
       "gw": 18,
-      "points": 17,
-      "net_points": 17,
+      "points": 54,
+      "net_points": 54,
       "transfer_cost": 0,
       "bank": 4,
       "value": 1013,
@@ -657,7 +657,7 @@
           "first_name": "Morgan",
           "second_name": "Gibbs-White",
           "element_type": 3,
-          "points": 8
+          "points": 9
         },
         {
           "element": 366,
@@ -775,8 +775,8 @@
     "1338459": {
       "entry_id": 1338459,
       "gw": 18,
-      "points": 18,
-      "net_points": 18,
+      "points": 50,
+      "net_points": 50,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1019,
@@ -967,8 +967,8 @@
     "3915093": {
       "entry_id": 3915093,
       "gw": 18,
-      "points": 31,
-      "net_points": 31,
+      "points": 89,
+      "net_points": 89,
       "transfer_cost": 0,
       "bank": 7,
       "value": 1010,
@@ -1079,7 +1079,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 17
+          "points": 16
         },
         {
           "element": 106,
@@ -1161,8 +1161,8 @@
     "4638841": {
       "entry_id": 4638841,
       "gw": 18,
-      "points": 14,
-      "net_points": 14,
+      "points": 90,
+      "net_points": 90,
       "transfer_cost": 0,
       "bank": 13,
       "value": 1003,
@@ -1237,7 +1237,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 17
+          "points": 16
         },
         {
           "element": 154,
@@ -1353,8 +1353,8 @@
     "4648250": {
       "entry_id": 4648250,
       "gw": 18,
-      "points": 16,
-      "net_points": 16,
+      "points": 110,
+      "net_points": 110,
       "transfer_cost": 0,
       "bank": 8,
       "value": 996,
@@ -1429,7 +1429,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 17
+          "points": 16
         },
         {
           "element": 15,
@@ -1547,8 +1547,8 @@
     "92255": {
       "entry_id": 92255,
       "gw": 18,
-      "points": 6,
-      "net_points": 6,
+      "points": 41,
+      "net_points": 41,
       "transfer_cost": 0,
       "bank": 10,
       "value": 1020,
@@ -1739,8 +1739,8 @@
     "1421188": {
       "entry_id": 1421188,
       "gw": 18,
-      "points": 12,
-      "net_points": 12,
+      "points": 64,
+      "net_points": 64,
       "transfer_cost": 0,
       "bank": 0,
       "value": 1018,
@@ -1827,7 +1827,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 17
+          "points": 16
         },
         {
           "element": 427,
@@ -1933,8 +1933,8 @@
     "749755": {
       "entry_id": 749755,
       "gw": 18,
-      "points": 18,
-      "net_points": 18,
+      "points": 53,
+      "net_points": 53,
       "transfer_cost": 0,
       "bank": 14,
       "value": 1037,
@@ -2021,7 +2021,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 17
+          "points": 16
         },
         {
           "element": 154,
@@ -2125,8 +2125,8 @@
     "778545": {
       "entry_id": 778545,
       "gw": 18,
-      "points": 18,
-      "net_points": 18,
+      "points": 63,
+      "net_points": 63,
       "transfer_cost": 0,
       "bank": 8,
       "value": 1024,
@@ -2213,7 +2213,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 17
+          "points": 16
         },
         {
           "element": 95,
@@ -2319,8 +2319,8 @@
     "1697319": {
       "entry_id": 1697319,
       "gw": 18,
-      "points": 2,
-      "net_points": 2,
+      "points": 67,
+      "net_points": 67,
       "transfer_cost": 0,
       "bank": 33,
       "value": 1025,
@@ -2407,7 +2407,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 17
+          "points": 16
         },
         {
           "element": 95,
@@ -2511,8 +2511,8 @@
     "9822516": {
       "entry_id": 9822516,
       "gw": 18,
-      "points": 7,
-      "net_points": 3,
+      "points": 82,
+      "net_points": 78,
       "transfer_cost": 4,
       "bank": 6,
       "value": 1022,
@@ -2575,7 +2575,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 17
+          "points": 16
         },
         {
           "element": 124,
@@ -2705,8 +2705,8 @@
     "7999563": {
       "entry_id": 7999563,
       "gw": 18,
-      "points": 21,
-      "net_points": 21,
+      "points": 72,
+      "net_points": 72,
       "transfer_cost": 0,
       "bank": 1,
       "value": 1016,
@@ -2793,7 +2793,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 17
+          "points": 16
         },
         {
           "element": 124,
@@ -2897,8 +2897,8 @@
     "7652885": {
       "entry_id": 7652885,
       "gw": 18,
-      "points": 20,
-      "net_points": 16,
+      "points": 60,
+      "net_points": 56,
       "transfer_cost": 4,
       "bank": 4,
       "value": 1016,
@@ -2961,7 +2961,7 @@
           "first_name": "Morgan",
           "second_name": "Rogers",
           "element_type": 3,
-          "points": 17
+          "points": 16
         },
         {
           "element": 53,
