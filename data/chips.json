@@ -20,7 +20,13 @@
       "activatedAt": "2026-10-17T00:01:59.970Z"
     },
     "double_player": {
-      "h1": null,
+      "h1": {
+        "gw": 19,
+        "status": "used",
+        "activatedAt": "2027-01-01T15:24:54.084Z",
+        "doubledPlayer": "Saady",
+        "zeroedPlayer": "Elfiky"
+      },
       "h2": null
     },
     "borrow": {
@@ -28,8 +34,8 @@
       "h2": null
     },
     "activeThisGW": {
-      "key": "one_v_one",
-      "gw": 18
+      "key": "double_player",
+      "gw": 19
     }
   },
   "Falcons": {
