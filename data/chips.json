@@ -243,7 +243,13 @@
       "activatedAt": "2026-12-29T17:23:15.368Z"
     },
     "double_player": {
-      "h1": null,
+      "h1": {
+        "gw": 19,
+        "status": "used",
+        "activatedAt": "2027-01-01T17:48:58.117Z",
+        "doubledPlayer": "Magdy",
+        "zeroedPlayer": "Ali"
+      },
       "h2": null
     },
     "borrow": {
@@ -251,8 +257,8 @@
       "h2": null
     },
     "activeThisGW": {
-      "key": "bonus3",
-      "gw": 18
+      "key": "double_player",
+      "gw": 19
     }
   }
 }
